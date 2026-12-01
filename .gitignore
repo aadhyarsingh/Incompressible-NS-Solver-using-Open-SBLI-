@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.save
+*_backup.py
+build*/
+*.o
+*.so
+*.exe
+CMakeCache.txt
+CMakeFiles/
+.env
+.venv/
