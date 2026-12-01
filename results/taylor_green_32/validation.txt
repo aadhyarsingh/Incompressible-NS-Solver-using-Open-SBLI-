@@ -1,0 +1,31 @@
+
+===== TAYLOR GREEN VALIDATION =====
+Grid: 32 x 32
+Final time: 1.0
+Time step: 0.001
+Viscosity: 0.01
+
+Velocity and pressure errors:
+Relative u error (%): 0.006397604428220487
+Relative v error (%): 0.006397604428220061
+Relative pressure error (%): 0.5222002814920911
+
+Incompressibility:
+RMS divergence: 9.634458223467422e-14
+Maximum divergence: 2.026758084371188e-13
+RMS pressure residual: 9.63419553889024e-11
+
+Kinetic energy:
+Initial energy: 0.25
+Numerical final energy: 0.24022809452504534
+Analytical final energy: 0.2401973597880808
+Relative energy error (%): 0.01279561814986884
+
+Pressure solver statistics:
+Completed steps: 1000
+Mean Jacobi iterations: 332.261
+Total Jacobi iterations: 332261
+Maximum RMS residual: 9.977289758424919e-11
+All pressure solves converged: True
+
+Validation plots saved.

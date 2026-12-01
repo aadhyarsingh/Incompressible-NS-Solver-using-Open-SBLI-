@@ -1,0 +1,16 @@
+
+===== PROJECTION VALIDATION =====
+Initial RMS divergence: 1.2615864444514893e-15
+Predicted RMS divergence: 0.000982484011799248
+Corrected RMS divergence: 9.97718026864705e-14
+Maximum corrected divergence: 1.9972912213006566e-13
+Mean pressure RHS: -1.7832957333041577e-15
+Mean pressure: 1.0116907311896739e-14
+RMS pressure residual: 9.977301072834918e-11
+Pressure RHS error: 1.1102230246251565e-13
+Horizontal correction error: 5.421010862427522e-20
+Vertical correction error: 5.421010862427522e-20
+Projection identity error: 2.0461027145971107e-16
+Divergence reduction factor: 9847311418.103476
+Projection validation: PASS
+Plot saved: projection_validation.png

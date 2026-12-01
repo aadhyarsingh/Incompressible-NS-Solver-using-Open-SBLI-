@@ -1,0 +1,2027 @@
+-----------------------------------------
+ MPI partition and reading input file time: 0.000001
+ -----------------------------------------
+[1;32mOpenSBLI is starting from the initial condition.
+[0mJacobi converged after 593 iterations
+Time step 1 time 0.00100000 Jacobi iterations 593 RMS residual 9.9772897584249189e-11
+Jacobi converged after 332 iterations
+Time step 2 time 0.00200000 Jacobi iterations 332 RMS residual 9.9557502505810988e-11
+Jacobi converged after 332 iterations
+Time step 3 time 0.00300000 Jacobi iterations 332 RMS residual 9.9554821937623874e-11
+Jacobi converged after 332 iterations
+Time step 4 time 0.00400000 Jacobi iterations 332 RMS residual 9.9550362990221243e-11
+Jacobi converged after 332 iterations
+Time step 5 time 0.00500000 Jacobi iterations 332 RMS residual 9.9546362577892185e-11
+Jacobi converged after 332 iterations
+Time step 6 time 0.00600000 Jacobi iterations 332 RMS residual 9.9542402528738749e-11
+Jacobi converged after 332 iterations
+Time step 7 time 0.00700000 Jacobi iterations 332 RMS residual 9.9538519944750292e-11
+Jacobi converged after 332 iterations
+Time step 8 time 0.00800000 Jacobi iterations 332 RMS residual 9.9534652844011788e-11
+Jacobi converged after 332 iterations
+Time step 9 time 0.00900000 Jacobi iterations 332 RMS residual 9.9530584317875886e-11
+Jacobi converged after 332 iterations
+Time step 10 time 0.01000000 Jacobi iterations 332 RMS residual 9.9526674615528278e-11
+Jacobi converged after 332 iterations
+Time step 11 time 0.01100000 Jacobi iterations 332 RMS residual 9.9522646564010966e-11
+Jacobi converged after 332 iterations
+Time step 12 time 0.01200000 Jacobi iterations 332 RMS residual 9.9518746710446050e-11
+Jacobi converged after 332 iterations
+Time step 13 time 0.01300000 Jacobi iterations 332 RMS residual 9.9514728926079635e-11
+Jacobi converged after 332 iterations
+Time step 14 time 0.01400000 Jacobi iterations 332 RMS residual 9.9510830642795839e-11
+Jacobi converged after 332 iterations
+Time step 15 time 0.01500000 Jacobi iterations 332 RMS residual 9.9506857614670755e-11
+Jacobi converged after 332 iterations
+Time step 16 time 0.01600000 Jacobi iterations 332 RMS residual 9.9502952532605935e-11
+Jacobi converged after 332 iterations
+Time step 17 time 0.01700000 Jacobi iterations 332 RMS residual 9.9498972909882020e-11
+Jacobi converged after 332 iterations
+Time step 18 time 0.01800000 Jacobi iterations 332 RMS residual 9.9495021048190955e-11
+Jacobi converged after 332 iterations
+Time step 19 time 0.01900000 Jacobi iterations 332 RMS residual 9.9490866512371252e-11
+Jacobi converged after 332 iterations
+Time step 20 time 0.02000000 Jacobi iterations 332 RMS residual 9.9486879782542740e-11
+Jacobi converged after 332 iterations
+Time step 21 time 0.02100000 Jacobi iterations 332 RMS residual 9.9482813542626957e-11
+Jacobi converged after 332 iterations
+Time step 22 time 0.02200000 Jacobi iterations 332 RMS residual 9.9478882946847762e-11
+Jacobi converged after 332 iterations
+Time step 23 time 0.02300000 Jacobi iterations 332 RMS residual 9.9474939765592345e-11
+Jacobi converged after 332 iterations
+Time step 24 time 0.02400000 Jacobi iterations 332 RMS residual 9.9470957264449122e-11
+Jacobi converged after 332 iterations
+Time step 25 time 0.02500000 Jacobi iterations 332 RMS residual 9.9467041500629363e-11
+Jacobi converged after 332 iterations
+Time step 26 time 0.02600000 Jacobi iterations 332 RMS residual 9.9463001900734888e-11
+Jacobi converged after 332 iterations
+Time step 27 time 0.02700000 Jacobi iterations 332 RMS residual 9.9459089251073442e-11
+Jacobi converged after 332 iterations
+Time step 28 time 0.02800000 Jacobi iterations 332 RMS residual 9.9455122782507276e-11
+Jacobi converged after 332 iterations
+Time step 29 time 0.02900000 Jacobi iterations 332 RMS residual 9.9451262906346303e-11
+Jacobi converged after 332 iterations
+Time step 30 time 0.03000000 Jacobi iterations 332 RMS residual 9.9447261251753097e-11
+Jacobi converged after 332 iterations
+Time step 31 time 0.03100000 Jacobi iterations 332 RMS residual 9.9443236087327423e-11
+Jacobi converged after 332 iterations
+Time step 32 time 0.03200000 Jacobi iterations 332 RMS residual 9.9439314627168340e-11
+Jacobi converged after 332 iterations
+Time step 33 time 0.03300000 Jacobi iterations 332 RMS residual 9.9435445420678684e-11
+Jacobi converged after 332 iterations
+Time step 34 time 0.03400000 Jacobi iterations 332 RMS residual 9.9431538120610270e-11
+Jacobi converged after 332 iterations
+Time step 35 time 0.03500000 Jacobi iterations 332 RMS residual 9.9427627698108015e-11
+Jacobi converged after 332 iterations
+Time step 36 time 0.03600000 Jacobi iterations 332 RMS residual 9.9423590776538065e-11
+Jacobi converged after 332 iterations
+Time step 37 time 0.03700000 Jacobi iterations 332 RMS residual 9.9419645624842114e-11
+Jacobi converged after 332 iterations
+Time step 38 time 0.03800000 Jacobi iterations 332 RMS residual 9.9415602161231652e-11
+Jacobi converged after 332 iterations
+Time step 39 time 0.03900000 Jacobi iterations 332 RMS residual 9.9411689496063827e-11
+Jacobi converged after 332 iterations
+Time step 40 time 0.04000000 Jacobi iterations 332 RMS residual 9.9407581336603885e-11
+Jacobi converged after 332 iterations
+Time step 41 time 0.04100000 Jacobi iterations 332 RMS residual 9.9403548010711905e-11
+Jacobi converged after 332 iterations
+Time step 42 time 0.04200000 Jacobi iterations 332 RMS residual 9.9399583944231373e-11
+Jacobi converged after 332 iterations
+Time step 43 time 0.04300000 Jacobi iterations 332 RMS residual 9.9395655866353799e-11
+Jacobi converged after 332 iterations
+Time step 44 time 0.04400000 Jacobi iterations 332 RMS residual 9.9391690586816207e-11
+Jacobi converged after 332 iterations
+Time step 45 time 0.04500000 Jacobi iterations 332 RMS residual 9.9387703676051449e-11
+Jacobi converged after 332 iterations
+Time step 46 time 0.04600000 Jacobi iterations 332 RMS residual 9.9383767006872275e-11
+Jacobi converged after 332 iterations
+Time step 47 time 0.04700000 Jacobi iterations 332 RMS residual 9.9379749269160372e-11
+Jacobi converged after 332 iterations
+Time step 48 time 0.04800000 Jacobi iterations 332 RMS residual 9.9375818268244682e-11
+Jacobi converged after 332 iterations
+Time step 49 time 0.04900000 Jacobi iterations 332 RMS residual 9.9371867906588943e-11
+Jacobi converged after 332 iterations
+Time step 50 time 0.05000000 Jacobi iterations 332 RMS residual 9.9367919402555235e-11
+Jacobi converged after 332 iterations
+Time step 51 time 0.05100000 Jacobi iterations 332 RMS residual 9.9363959046236912e-11
+Jacobi converged after 332 iterations
+Time step 52 time 0.05200000 Jacobi iterations 332 RMS residual 9.9360015000987649e-11
+Jacobi converged after 332 iterations
+Time step 53 time 0.05300000 Jacobi iterations 332 RMS residual 9.9356098990140133e-11
+Jacobi converged after 332 iterations
+Time step 54 time 0.05400000 Jacobi iterations 332 RMS residual 9.9352151092220097e-11
+Jacobi converged after 332 iterations
+Time step 55 time 0.05500000 Jacobi iterations 332 RMS residual 9.9348181560524571e-11
+Jacobi converged after 332 iterations
+Time step 56 time 0.05600000 Jacobi iterations 332 RMS residual 9.9344191686337822e-11
+Jacobi converged after 332 iterations
+Time step 57 time 0.05700000 Jacobi iterations 332 RMS residual 9.9340297926118044e-11
+Jacobi converged after 332 iterations
+Time step 58 time 0.05800000 Jacobi iterations 332 RMS residual 9.9336535103534022e-11
+Jacobi converged after 332 iterations
+Time step 59 time 0.05900000 Jacobi iterations 332 RMS residual 9.9332497538251176e-11
+Jacobi converged after 332 iterations
+Time step 60 time 0.06000000 Jacobi iterations 332 RMS residual 9.9328461294678096e-11
+Jacobi converged after 332 iterations
+Time step 61 time 0.06100000 Jacobi iterations 332 RMS residual 9.9324380218060572e-11
+Jacobi converged after 332 iterations
+Time step 62 time 0.06200000 Jacobi iterations 332 RMS residual 9.9320608194364814e-11
+Jacobi converged after 332 iterations
+Time step 63 time 0.06300000 Jacobi iterations 332 RMS residual 9.9316757944486011e-11
+Jacobi converged after 332 iterations
+Time step 64 time 0.06400000 Jacobi iterations 332 RMS residual 9.9312679984472153e-11
+Jacobi converged after 332 iterations
+Time step 65 time 0.06500000 Jacobi iterations 332 RMS residual 9.9309128434405393e-11
+Jacobi converged after 332 iterations
+Time step 66 time 0.06600000 Jacobi iterations 332 RMS residual 9.9305040500210447e-11
+Jacobi converged after 332 iterations
+Time step 67 time 0.06700000 Jacobi iterations 332 RMS residual 9.9300902789402058e-11
+Jacobi converged after 332 iterations
+Time step 68 time 0.06800000 Jacobi iterations 332 RMS residual 9.9296968568070115e-11
+Jacobi converged after 332 iterations
+Time step 69 time 0.06900000 Jacobi iterations 332 RMS residual 9.9293204095051391e-11
+Jacobi converged after 332 iterations
+Time step 70 time 0.07000000 Jacobi iterations 332 RMS residual 9.9289274788550213e-11
+Jacobi converged after 332 iterations
+Time step 71 time 0.07100000 Jacobi iterations 332 RMS residual 9.9285237861771455e-11
+Jacobi converged after 332 iterations
+Time step 72 time 0.07200000 Jacobi iterations 332 RMS residual 9.9281200051890151e-11
+Jacobi converged after 332 iterations
+Time step 73 time 0.07300000 Jacobi iterations 332 RMS residual 9.9277379993631360e-11
+Jacobi converged after 332 iterations
+Time step 74 time 0.07400000 Jacobi iterations 332 RMS residual 9.9273593202462740e-11
+Jacobi converged after 332 iterations
+Time step 75 time 0.07500000 Jacobi iterations 332 RMS residual 9.9269466486347987e-11
+Jacobi converged after 332 iterations
+Time step 76 time 0.07600000 Jacobi iterations 332 RMS residual 9.9265684211960056e-11
+Jacobi converged after 332 iterations
+Time step 77 time 0.07700000 Jacobi iterations 332 RMS residual 9.9261858408458053e-11
+Jacobi converged after 332 iterations
+Time step 78 time 0.07800000 Jacobi iterations 332 RMS residual 9.9257748018338614e-11
+Jacobi converged after 332 iterations
+Time step 79 time 0.07900000 Jacobi iterations 332 RMS residual 9.9254047009860158e-11
+Jacobi converged after 332 iterations
+Time step 80 time 0.08000000 Jacobi iterations 332 RMS residual 9.9250764539003975e-11
+Jacobi converged after 332 iterations
+Time step 81 time 0.08100000 Jacobi iterations 332 RMS residual 9.9246986859432745e-11
+Jacobi converged after 332 iterations
+Time step 82 time 0.08200000 Jacobi iterations 332 RMS residual 9.9243153897513650e-11
+Jacobi converged after 332 iterations
+Time step 83 time 0.08300000 Jacobi iterations 332 RMS residual 9.9239447786750553e-11
+Jacobi converged after 332 iterations
+Time step 84 time 0.08400000 Jacobi iterations 332 RMS residual 9.9235406536378142e-11
+Jacobi converged after 332 iterations
+Time step 85 time 0.08500000 Jacobi iterations 332 RMS residual 9.9231432313443823e-11
+Jacobi converged after 332 iterations
+Time step 86 time 0.08600000 Jacobi iterations 332 RMS residual 9.9227268031319283e-11
+Jacobi converged after 332 iterations
+Time step 87 time 0.08700000 Jacobi iterations 332 RMS residual 9.9223769593744368e-11
+Jacobi converged after 332 iterations
+Time step 88 time 0.08800000 Jacobi iterations 332 RMS residual 9.9219622558399565e-11
+Jacobi converged after 332 iterations
+Time step 89 time 0.08900000 Jacobi iterations 332 RMS residual 9.9215999754138191e-11
+Jacobi converged after 332 iterations
+Time step 90 time 0.09000000 Jacobi iterations 332 RMS residual 9.9212567006160028e-11
+Jacobi converged after 332 iterations
+Time step 91 time 0.09100000 Jacobi iterations 332 RMS residual 9.9209135118652284e-11
+Jacobi converged after 332 iterations
+Time step 92 time 0.09200000 Jacobi iterations 332 RMS residual 9.9204924002049963e-11
+Jacobi converged after 332 iterations
+Time step 93 time 0.09300000 Jacobi iterations 332 RMS residual 9.9201083484848286e-11
+Jacobi converged after 332 iterations
+Time step 94 time 0.09400000 Jacobi iterations 332 RMS residual 9.9197205696888537e-11
+Jacobi converged after 332 iterations
+Time step 95 time 0.09500000 Jacobi iterations 332 RMS residual 9.9193796944955599e-11
+Jacobi converged after 332 iterations
+Time step 96 time 0.09600000 Jacobi iterations 332 RMS residual 9.9189428268744843e-11
+Jacobi converged after 332 iterations
+Time step 97 time 0.09700000 Jacobi iterations 332 RMS residual 9.9185245293851464e-11
+Jacobi converged after 332 iterations
+Time step 98 time 0.09800000 Jacobi iterations 332 RMS residual 9.9181716015531682e-11
+Jacobi converged after 332 iterations
+Time step 99 time 0.09900000 Jacobi iterations 332 RMS residual 9.9178161991742643e-11
+Jacobi converged after 332 iterations
+Time step 100 time 0.10000000 Jacobi iterations 332 RMS residual 9.9174587655336551e-11
+Jacobi converged after 332 iterations
+Time step 101 time 0.10100000 Jacobi iterations 332 RMS residual 9.9171152247287788e-11
+Jacobi converged after 332 iterations
+Time step 102 time 0.10200000 Jacobi iterations 332 RMS residual 9.9167334706416486e-11
+Jacobi converged after 332 iterations
+Time step 103 time 0.10300000 Jacobi iterations 332 RMS residual 9.9162945228281180e-11
+Jacobi converged after 332 iterations
+Time step 104 time 0.10400000 Jacobi iterations 332 RMS residual 9.9158984164164777e-11
+Jacobi converged after 332 iterations
+Time step 105 time 0.10500000 Jacobi iterations 332 RMS residual 9.9154965810879291e-11
+Jacobi converged after 332 iterations
+Time step 106 time 0.10600000 Jacobi iterations 332 RMS residual 9.9151301889256598e-11
+Jacobi converged after 332 iterations
+Time step 107 time 0.10700000 Jacobi iterations 332 RMS residual 9.9148164363277771e-11
+Jacobi converged after 332 iterations
+Time step 108 time 0.10800000 Jacobi iterations 332 RMS residual 9.9143688253140586e-11
+Jacobi converged after 332 iterations
+Time step 109 time 0.10900000 Jacobi iterations 332 RMS residual 9.9139728028238283e-11
+Jacobi converged after 332 iterations
+Time step 110 time 0.11000000 Jacobi iterations 332 RMS residual 9.9136050385060214e-11
+Jacobi converged after 332 iterations
+Time step 111 time 0.11100000 Jacobi iterations 332 RMS residual 9.9132020369407256e-11
+Jacobi converged after 332 iterations
+Time step 112 time 0.11200000 Jacobi iterations 332 RMS residual 9.9127950235695245e-11
+Jacobi converged after 332 iterations
+Time step 113 time 0.11300000 Jacobi iterations 332 RMS residual 9.9124095825370400e-11
+Jacobi converged after 332 iterations
+Time step 114 time 0.11400000 Jacobi iterations 332 RMS residual 9.9121308493191624e-11
+Jacobi converged after 332 iterations
+Time step 115 time 0.11500000 Jacobi iterations 332 RMS residual 9.9117246087138827e-11
+Jacobi converged after 332 iterations
+Time step 116 time 0.11600000 Jacobi iterations 332 RMS residual 9.9113582326318183e-11
+Jacobi converged after 332 iterations
+Time step 117 time 0.11700000 Jacobi iterations 332 RMS residual 9.9109306893877201e-11
+Jacobi converged after 332 iterations
+Time step 118 time 0.11800000 Jacobi iterations 332 RMS residual 9.9104956229420227e-11
+Jacobi converged after 332 iterations
+Time step 119 time 0.11900000 Jacobi iterations 332 RMS residual 9.9100939721802900e-11
+Jacobi converged after 332 iterations
+Time step 120 time 0.12000000 Jacobi iterations 332 RMS residual 9.9097313013916957e-11
+Jacobi converged after 332 iterations
+Time step 121 time 0.12100000 Jacobi iterations 332 RMS residual 9.9093673936840927e-11
+Jacobi converged after 332 iterations
+Time step 122 time 0.12200000 Jacobi iterations 332 RMS residual 9.9090115029723985e-11
+Jacobi converged after 332 iterations
+Time step 123 time 0.12300000 Jacobi iterations 332 RMS residual 9.9085754637930886e-11
+Jacobi converged after 332 iterations
+Time step 124 time 0.12400000 Jacobi iterations 332 RMS residual 9.9081248443560823e-11
+Jacobi converged after 332 iterations
+Time step 125 time 0.12500000 Jacobi iterations 332 RMS residual 9.9078038976906236e-11
+Jacobi converged after 332 iterations
+Time step 126 time 0.12600000 Jacobi iterations 332 RMS residual 9.9074698903622917e-11
+Jacobi converged after 332 iterations
+Time step 127 time 0.12700000 Jacobi iterations 332 RMS residual 9.9070576128473269e-11
+Jacobi converged after 332 iterations
+Time step 128 time 0.12800000 Jacobi iterations 332 RMS residual 9.9066547726258740e-11
+Jacobi converged after 332 iterations
+Time step 129 time 0.12900000 Jacobi iterations 332 RMS residual 9.9062929259942176e-11
+Jacobi converged after 332 iterations
+Time step 130 time 0.13000000 Jacobi iterations 332 RMS residual 9.9058699226283060e-11
+Jacobi converged after 332 iterations
+Time step 131 time 0.13100000 Jacobi iterations 332 RMS residual 9.9054742008068701e-11
+Jacobi converged after 332 iterations
+Time step 132 time 0.13200000 Jacobi iterations 332 RMS residual 9.9051356680354894e-11
+Jacobi converged after 332 iterations
+Time step 133 time 0.13300000 Jacobi iterations 332 RMS residual 9.9047327395986117e-11
+Jacobi converged after 332 iterations
+Time step 134 time 0.13400000 Jacobi iterations 332 RMS residual 9.9043215118453778e-11
+Jacobi converged after 332 iterations
+Time step 135 time 0.13500000 Jacobi iterations 332 RMS residual 9.9039414575261632e-11
+Jacobi converged after 332 iterations
+Time step 136 time 0.13600000 Jacobi iterations 332 RMS residual 9.9034710506301987e-11
+Jacobi converged after 332 iterations
+Time step 137 time 0.13700000 Jacobi iterations 332 RMS residual 9.9030894522704753e-11
+Jacobi converged after 332 iterations
+Time step 138 time 0.13800000 Jacobi iterations 332 RMS residual 9.9026100953860858e-11
+Jacobi converged after 332 iterations
+Time step 139 time 0.13900000 Jacobi iterations 332 RMS residual 9.9021748976199396e-11
+Jacobi converged after 332 iterations
+Time step 140 time 0.14000000 Jacobi iterations 332 RMS residual 9.9018162221775248e-11
+Jacobi converged after 332 iterations
+Time step 141 time 0.14100000 Jacobi iterations 332 RMS residual 9.9014389891828057e-11
+Jacobi converged after 332 iterations
+Time step 142 time 0.14200000 Jacobi iterations 332 RMS residual 9.9010020460127605e-11
+Jacobi converged after 332 iterations
+Time step 143 time 0.14300000 Jacobi iterations 332 RMS residual 9.9006950155459135e-11
+Jacobi converged after 332 iterations
+Time step 144 time 0.14400000 Jacobi iterations 332 RMS residual 9.9002618951392024e-11
+Jacobi converged after 332 iterations
+Time step 145 time 0.14500000 Jacobi iterations 332 RMS residual 9.8999193732379213e-11
+Jacobi converged after 332 iterations
+Time step 146 time 0.14600000 Jacobi iterations 332 RMS residual 9.8995382837252768e-11
+Jacobi converged after 332 iterations
+Time step 147 time 0.14700000 Jacobi iterations 332 RMS residual 9.8991504030678967e-11
+Jacobi converged after 332 iterations
+Time step 148 time 0.14800000 Jacobi iterations 332 RMS residual 9.8988829093554801e-11
+Jacobi converged after 332 iterations
+Time step 149 time 0.14900000 Jacobi iterations 332 RMS residual 9.8984869883083394e-11
+Jacobi converged after 332 iterations
+Time step 150 time 0.15000000 Jacobi iterations 332 RMS residual 9.8980868431436522e-11
+Jacobi converged after 332 iterations
+Time step 151 time 0.15100000 Jacobi iterations 332 RMS residual 9.8977186648447660e-11
+Jacobi converged after 332 iterations
+Time step 152 time 0.15200000 Jacobi iterations 332 RMS residual 9.8973292079886527e-11
+Jacobi converged after 332 iterations
+Time step 153 time 0.15300000 Jacobi iterations 332 RMS residual 9.8968760464622274e-11
+Jacobi converged after 332 iterations
+Time step 154 time 0.15400000 Jacobi iterations 332 RMS residual 9.8963803640256203e-11
+Jacobi converged after 332 iterations
+Time step 155 time 0.15500000 Jacobi iterations 332 RMS residual 9.8959312397182924e-11
+Jacobi converged after 332 iterations
+Time step 156 time 0.15600000 Jacobi iterations 332 RMS residual 9.8955341264065758e-11
+Jacobi converged after 332 iterations
+Time step 157 time 0.15700000 Jacobi iterations 332 RMS residual 9.8950967126461479e-11
+Jacobi converged after 332 iterations
+Time step 158 time 0.15800000 Jacobi iterations 332 RMS residual 9.8946884318619169e-11
+Jacobi converged after 332 iterations
+Time step 159 time 0.15900000 Jacobi iterations 332 RMS residual 9.8944214321297991e-11
+Jacobi converged after 332 iterations
+Time step 160 time 0.16000000 Jacobi iterations 332 RMS residual 9.8940370578035147e-11
+Jacobi converged after 332 iterations
+Time step 161 time 0.16100000 Jacobi iterations 332 RMS residual 9.8935857168238419e-11
+Jacobi converged after 332 iterations
+Time step 162 time 0.16200000 Jacobi iterations 332 RMS residual 9.8932815805006567e-11
+Jacobi converged after 332 iterations
+Time step 163 time 0.16300000 Jacobi iterations 332 RMS residual 9.8929101695146514e-11
+Jacobi converged after 332 iterations
+Time step 164 time 0.16400000 Jacobi iterations 332 RMS residual 9.8925777339057171e-11
+Jacobi converged after 332 iterations
+Time step 165 time 0.16500000 Jacobi iterations 332 RMS residual 9.8922846790295383e-11
+Jacobi converged after 332 iterations
+Time step 166 time 0.16600000 Jacobi iterations 332 RMS residual 9.8918229731519706e-11
+Jacobi converged after 332 iterations
+Time step 167 time 0.16700000 Jacobi iterations 332 RMS residual 9.8914196347536706e-11
+Jacobi converged after 332 iterations
+Time step 168 time 0.16800000 Jacobi iterations 332 RMS residual 9.8909472794016295e-11
+Jacobi converged after 332 iterations
+Time step 169 time 0.16900000 Jacobi iterations 332 RMS residual 9.8905763785510731e-11
+Jacobi converged after 332 iterations
+Time step 170 time 0.17000000 Jacobi iterations 332 RMS residual 9.8902215354754431e-11
+Jacobi converged after 332 iterations
+Time step 171 time 0.17100000 Jacobi iterations 332 RMS residual 9.8899145223736995e-11
+Jacobi converged after 332 iterations
+Time step 172 time 0.17200000 Jacobi iterations 332 RMS residual 9.8894084090352020e-11
+Jacobi converged after 332 iterations
+Time step 173 time 0.17300000 Jacobi iterations 332 RMS residual 9.8890027414166195e-11
+Jacobi converged after 332 iterations
+Time step 174 time 0.17400000 Jacobi iterations 332 RMS residual 9.8886174529086403e-11
+Jacobi converged after 332 iterations
+Time step 175 time 0.17500000 Jacobi iterations 332 RMS residual 9.8882816730163347e-11
+Jacobi converged after 332 iterations
+Time step 176 time 0.17600000 Jacobi iterations 332 RMS residual 9.8878962116442648e-11
+Jacobi converged after 332 iterations
+Time step 177 time 0.17700000 Jacobi iterations 332 RMS residual 9.8875157296767900e-11
+Jacobi converged after 332 iterations
+Time step 178 time 0.17800000 Jacobi iterations 332 RMS residual 9.8871322258443862e-11
+Jacobi converged after 332 iterations
+Time step 179 time 0.17900000 Jacobi iterations 332 RMS residual 9.8866929016716178e-11
+Jacobi converged after 332 iterations
+Time step 180 time 0.18000000 Jacobi iterations 332 RMS residual 9.8863602554231554e-11
+Jacobi converged after 332 iterations
+Time step 181 time 0.18100000 Jacobi iterations 332 RMS residual 9.8859246523738193e-11
+Jacobi converged after 332 iterations
+Time step 182 time 0.18200000 Jacobi iterations 332 RMS residual 9.8855067000235421e-11
+Jacobi converged after 332 iterations
+Time step 183 time 0.18300000 Jacobi iterations 332 RMS residual 9.8851247587071241e-11
+Jacobi converged after 332 iterations
+Time step 184 time 0.18400000 Jacobi iterations 332 RMS residual 9.8847599881401672e-11
+Jacobi converged after 332 iterations
+Time step 185 time 0.18500000 Jacobi iterations 332 RMS residual 9.8842924433279712e-11
+Jacobi converged after 332 iterations
+Time step 186 time 0.18600000 Jacobi iterations 332 RMS residual 9.8838597901662878e-11
+Jacobi converged after 332 iterations
+Time step 187 time 0.18700000 Jacobi iterations 332 RMS residual 9.8835664165596436e-11
+Jacobi converged after 332 iterations
+Time step 188 time 0.18800000 Jacobi iterations 332 RMS residual 9.8831493981597499e-11
+Jacobi converged after 332 iterations
+Time step 189 time 0.18900000 Jacobi iterations 332 RMS residual 9.8826973274181810e-11
+Jacobi converged after 332 iterations
+Time step 190 time 0.19000000 Jacobi iterations 332 RMS residual 9.8823359113863810e-11
+Jacobi converged after 332 iterations
+Time step 191 time 0.19100000 Jacobi iterations 332 RMS residual 9.8819217706379086e-11
+Jacobi converged after 332 iterations
+Time step 192 time 0.19200000 Jacobi iterations 332 RMS residual 9.8814528978340627e-11
+Jacobi converged after 332 iterations
+Time step 193 time 0.19300000 Jacobi iterations 332 RMS residual 9.8809649813966768e-11
+Jacobi converged after 332 iterations
+Time step 194 time 0.19400000 Jacobi iterations 332 RMS residual 9.8806507885615377e-11
+Jacobi converged after 332 iterations
+Time step 195 time 0.19500000 Jacobi iterations 332 RMS residual 9.8802968856999212e-11
+Jacobi converged after 332 iterations
+Time step 196 time 0.19600000 Jacobi iterations 332 RMS residual 9.8798497213281014e-11
+Jacobi converged after 332 iterations
+Time step 197 time 0.19700000 Jacobi iterations 332 RMS residual 9.8793640131820132e-11
+Jacobi converged after 332 iterations
+Time step 198 time 0.19800000 Jacobi iterations 332 RMS residual 9.8789110744415498e-11
+Jacobi converged after 332 iterations
+Time step 199 time 0.19900000 Jacobi iterations 332 RMS residual 9.8785819297357949e-11
+Jacobi converged after 332 iterations
+Time step 200 time 0.20000000 Jacobi iterations 332 RMS residual 9.8781742999093783e-11
+Jacobi converged after 332 iterations
+Time step 201 time 0.20100000 Jacobi iterations 332 RMS residual 9.8777531874009850e-11
+Jacobi converged after 332 iterations
+Time step 202 time 0.20200000 Jacobi iterations 332 RMS residual 9.8774178719363843e-11
+Jacobi converged after 332 iterations
+Time step 203 time 0.20300000 Jacobi iterations 332 RMS residual 9.8769861305011376e-11
+Jacobi converged after 332 iterations
+Time step 204 time 0.20400000 Jacobi iterations 332 RMS residual 9.8766362437467281e-11
+Jacobi converged after 332 iterations
+Time step 205 time 0.20500000 Jacobi iterations 332 RMS residual 9.8762675091664087e-11
+Jacobi converged after 332 iterations
+Time step 206 time 0.20600000 Jacobi iterations 332 RMS residual 9.8759228708355908e-11
+Jacobi converged after 332 iterations
+Time step 207 time 0.20700000 Jacobi iterations 332 RMS residual 9.8754814298992208e-11
+Jacobi converged after 332 iterations
+Time step 208 time 0.20800000 Jacobi iterations 332 RMS residual 9.8751028599063994e-11
+Jacobi converged after 332 iterations
+Time step 209 time 0.20900000 Jacobi iterations 332 RMS residual 9.8747697657424478e-11
+Jacobi converged after 332 iterations
+Time step 210 time 0.21000000 Jacobi iterations 332 RMS residual 9.8744615704130047e-11
+Jacobi converged after 332 iterations
+Time step 211 time 0.21100000 Jacobi iterations 332 RMS residual 9.8740200443787154e-11
+Jacobi converged after 332 iterations
+Time step 212 time 0.21200000 Jacobi iterations 332 RMS residual 9.8735763166858786e-11
+Jacobi converged after 332 iterations
+Time step 213 time 0.21300000 Jacobi iterations 332 RMS residual 9.8732455788135523e-11
+Jacobi converged after 332 iterations
+Time step 214 time 0.21400000 Jacobi iterations 332 RMS residual 9.8728035277990874e-11
+Jacobi converged after 332 iterations
+Time step 215 time 0.21500000 Jacobi iterations 332 RMS residual 9.8725352945314434e-11
+Jacobi converged after 332 iterations
+Time step 216 time 0.21600000 Jacobi iterations 332 RMS residual 9.8720972348017335e-11
+Jacobi converged after 332 iterations
+Time step 217 time 0.21700000 Jacobi iterations 332 RMS residual 9.8716457622081192e-11
+Jacobi converged after 332 iterations
+Time step 218 time 0.21800000 Jacobi iterations 332 RMS residual 9.8712221957368343e-11
+Jacobi converged after 332 iterations
+Time step 219 time 0.21900000 Jacobi iterations 332 RMS residual 9.8708254464470820e-11
+Jacobi converged after 332 iterations
+Time step 220 time 0.22000000 Jacobi iterations 332 RMS residual 9.8704493297968404e-11
+Jacobi converged after 332 iterations
+Time step 221 time 0.22100000 Jacobi iterations 332 RMS residual 9.8699745263779167e-11
+Jacobi converged after 332 iterations
+Time step 222 time 0.22200000 Jacobi iterations 332 RMS residual 9.8695363799638210e-11
+Jacobi converged after 332 iterations
+Time step 223 time 0.22300000 Jacobi iterations 332 RMS residual 9.8692412199067005e-11
+Jacobi converged after 332 iterations
+Time step 224 time 0.22400000 Jacobi iterations 332 RMS residual 9.8688934405384884e-11
+Jacobi converged after 332 iterations
+Time step 225 time 0.22500000 Jacobi iterations 332 RMS residual 9.8684613635150164e-11
+Jacobi converged after 332 iterations
+Time step 226 time 0.22600000 Jacobi iterations 332 RMS residual 9.8679389395028624e-11
+Jacobi converged after 332 iterations
+Time step 227 time 0.22700000 Jacobi iterations 332 RMS residual 9.8675670765695745e-11
+Jacobi converged after 332 iterations
+Time step 228 time 0.22800000 Jacobi iterations 332 RMS residual 9.8671543087849708e-11
+Jacobi converged after 332 iterations
+Time step 229 time 0.22900000 Jacobi iterations 332 RMS residual 9.8666620765118189e-11
+Jacobi converged after 332 iterations
+Time step 230 time 0.23000000 Jacobi iterations 332 RMS residual 9.8662834120802755e-11
+Jacobi converged after 332 iterations
+Time step 231 time 0.23100000 Jacobi iterations 332 RMS residual 9.8659203765250567e-11
+Jacobi converged after 332 iterations
+Time step 232 time 0.23200000 Jacobi iterations 332 RMS residual 9.8655479087406695e-11
+Jacobi converged after 332 iterations
+Time step 233 time 0.23300000 Jacobi iterations 332 RMS residual 9.8652432147293051e-11
+Jacobi converged after 332 iterations
+Time step 234 time 0.23400000 Jacobi iterations 332 RMS residual 9.8649111182239121e-11
+Jacobi converged after 332 iterations
+Time step 235 time 0.23500000 Jacobi iterations 332 RMS residual 9.8645580012091129e-11
+Jacobi converged after 332 iterations
+Time step 236 time 0.23600000 Jacobi iterations 332 RMS residual 9.8642775169384605e-11
+Jacobi converged after 332 iterations
+Time step 237 time 0.23700000 Jacobi iterations 332 RMS residual 9.8637744355807641e-11
+Jacobi converged after 332 iterations
+Time step 238 time 0.23800000 Jacobi iterations 332 RMS residual 9.8633620926358969e-11
+Jacobi converged after 332 iterations
+Time step 239 time 0.23900000 Jacobi iterations 332 RMS residual 9.8629718443635256e-11
+Jacobi converged after 332 iterations
+Time step 240 time 0.24000000 Jacobi iterations 332 RMS residual 9.8625740302796090e-11
+Jacobi converged after 332 iterations
+Time step 241 time 0.24100000 Jacobi iterations 332 RMS residual 9.8622245408647361e-11
+Jacobi converged after 332 iterations
+Time step 242 time 0.24200000 Jacobi iterations 332 RMS residual 9.8618474929926929e-11
+Jacobi converged after 332 iterations
+Time step 243 time 0.24300000 Jacobi iterations 332 RMS residual 9.8614137731288834e-11
+Jacobi converged after 332 iterations
+Time step 244 time 0.24400000 Jacobi iterations 332 RMS residual 9.8609759685959071e-11
+Jacobi converged after 332 iterations
+Time step 245 time 0.24500000 Jacobi iterations 332 RMS residual 9.8605123768421338e-11
+Jacobi converged after 332 iterations
+Time step 246 time 0.24600000 Jacobi iterations 332 RMS residual 9.8601912768327054e-11
+Jacobi converged after 332 iterations
+Time step 247 time 0.24700000 Jacobi iterations 332 RMS residual 9.8597694043022647e-11
+Jacobi converged after 332 iterations
+Time step 248 time 0.24800000 Jacobi iterations 332 RMS residual 9.8593232575519839e-11
+Jacobi converged after 332 iterations
+Time step 249 time 0.24900000 Jacobi iterations 332 RMS residual 9.8588699503403352e-11
+Jacobi converged after 332 iterations
+Time step 250 time 0.25000000 Jacobi iterations 332 RMS residual 9.8584790862427512e-11
+Jacobi converged after 332 iterations
+Time step 251 time 0.25100000 Jacobi iterations 332 RMS residual 9.8580866530880917e-11
+Jacobi converged after 332 iterations
+Time step 252 time 0.25200000 Jacobi iterations 332 RMS residual 9.8576805027008411e-11
+Jacobi converged after 332 iterations
+Time step 253 time 0.25300000 Jacobi iterations 332 RMS residual 9.8573074914133625e-11
+Jacobi converged after 332 iterations
+Time step 254 time 0.25400000 Jacobi iterations 332 RMS residual 9.8569788891457712e-11
+Jacobi converged after 332 iterations
+Time step 255 time 0.25500000 Jacobi iterations 332 RMS residual 9.8565833105635805e-11
+Jacobi converged after 332 iterations
+Time step 256 time 0.25600000 Jacobi iterations 332 RMS residual 9.8561424983067673e-11
+Jacobi converged after 332 iterations
+Time step 257 time 0.25700000 Jacobi iterations 332 RMS residual 9.8556773047104975e-11
+Jacobi converged after 332 iterations
+Time step 258 time 0.25800000 Jacobi iterations 332 RMS residual 9.8552555173618729e-11
+Jacobi converged after 332 iterations
+Time step 259 time 0.25900000 Jacobi iterations 332 RMS residual 9.8549137220753087e-11
+Jacobi converged after 332 iterations
+Time step 260 time 0.26000000 Jacobi iterations 332 RMS residual 9.8545028006960994e-11
+Jacobi converged after 332 iterations
+Time step 261 time 0.26100000 Jacobi iterations 332 RMS residual 9.8540927039147888e-11
+Jacobi converged after 332 iterations
+Time step 262 time 0.26200000 Jacobi iterations 332 RMS residual 9.8537327127065105e-11
+Jacobi converged after 332 iterations
+Time step 263 time 0.26300000 Jacobi iterations 332 RMS residual 9.8533905167785490e-11
+Jacobi converged after 332 iterations
+Time step 264 time 0.26400000 Jacobi iterations 332 RMS residual 9.8530631754009227e-11
+Jacobi converged after 332 iterations
+Time step 265 time 0.26500000 Jacobi iterations 332 RMS residual 9.8526887092608932e-11
+Jacobi converged after 332 iterations
+Time step 266 time 0.26600000 Jacobi iterations 332 RMS residual 9.8522030285868406e-11
+Jacobi converged after 332 iterations
+Time step 267 time 0.26700000 Jacobi iterations 332 RMS residual 9.8519071354836442e-11
+Jacobi converged after 332 iterations
+Time step 268 time 0.26800000 Jacobi iterations 332 RMS residual 9.8514313092371136e-11
+Jacobi converged after 332 iterations
+Time step 269 time 0.26900000 Jacobi iterations 332 RMS residual 9.8510799333144219e-11
+Jacobi converged after 332 iterations
+Time step 270 time 0.27000000 Jacobi iterations 332 RMS residual 9.8506653799813165e-11
+Jacobi converged after 332 iterations
+Time step 271 time 0.27100000 Jacobi iterations 332 RMS residual 9.8501601078783275e-11
+Jacobi converged after 332 iterations
+Time step 272 time 0.27200000 Jacobi iterations 332 RMS residual 9.8497552562380225e-11
+Jacobi converged after 332 iterations
+Time step 273 time 0.27300000 Jacobi iterations 332 RMS residual 9.8494339622541730e-11
+Jacobi converged after 332 iterations
+Time step 274 time 0.27400000 Jacobi iterations 332 RMS residual 9.8490470514297220e-11
+Jacobi converged after 332 iterations
+Time step 275 time 0.27500000 Jacobi iterations 332 RMS residual 9.8486184890915106e-11
+Jacobi converged after 332 iterations
+Time step 276 time 0.27600000 Jacobi iterations 332 RMS residual 9.8481822676861032e-11
+Jacobi converged after 332 iterations
+Time step 277 time 0.27700000 Jacobi iterations 332 RMS residual 9.8477327108595147e-11
+Jacobi converged after 332 iterations
+Time step 278 time 0.27800000 Jacobi iterations 332 RMS residual 9.8472529263833835e-11
+Jacobi converged after 332 iterations
+Time step 279 time 0.27900000 Jacobi iterations 332 RMS residual 9.8468431371840797e-11
+Jacobi converged after 332 iterations
+Time step 280 time 0.28000000 Jacobi iterations 332 RMS residual 9.8464463808189463e-11
+Jacobi converged after 332 iterations
+Time step 281 time 0.28100000 Jacobi iterations 332 RMS residual 9.8460857553899421e-11
+Jacobi converged after 332 iterations
+Time step 282 time 0.28200000 Jacobi iterations 332 RMS residual 9.8456375801814431e-11
+Jacobi converged after 332 iterations
+Time step 283 time 0.28300000 Jacobi iterations 332 RMS residual 9.8452186424007381e-11
+Jacobi converged after 332 iterations
+Time step 284 time 0.28400000 Jacobi iterations 332 RMS residual 9.8448348576539584e-11
+Jacobi converged after 332 iterations
+Time step 285 time 0.28500000 Jacobi iterations 332 RMS residual 9.8444273566297078e-11
+Jacobi converged after 332 iterations
+Time step 286 time 0.28600000 Jacobi iterations 332 RMS residual 9.8440764082906012e-11
+Jacobi converged after 332 iterations
+Time step 287 time 0.28700000 Jacobi iterations 332 RMS residual 9.8437292666776965e-11
+Jacobi converged after 332 iterations
+Time step 288 time 0.28800000 Jacobi iterations 332 RMS residual 9.8433417000235906e-11
+Jacobi converged after 332 iterations
+Time step 289 time 0.28900000 Jacobi iterations 332 RMS residual 9.8429108943588737e-11
+Jacobi converged after 332 iterations
+Time step 290 time 0.29000000 Jacobi iterations 332 RMS residual 9.8424997834994940e-11
+Jacobi converged after 332 iterations
+Time step 291 time 0.29100000 Jacobi iterations 332 RMS residual 9.8422061036644155e-11
+Jacobi converged after 332 iterations
+Time step 292 time 0.29200000 Jacobi iterations 332 RMS residual 9.8418018598182873e-11
+Jacobi converged after 332 iterations
+Time step 293 time 0.29300000 Jacobi iterations 332 RMS residual 9.8413767310175109e-11
+Jacobi converged after 332 iterations
+Time step 294 time 0.29400000 Jacobi iterations 332 RMS residual 9.8409574294534109e-11
+Jacobi converged after 332 iterations
+Time step 295 time 0.29500000 Jacobi iterations 332 RMS residual 9.8406029784426233e-11
+Jacobi converged after 332 iterations
+Time step 296 time 0.29600000 Jacobi iterations 332 RMS residual 9.8401743610781630e-11
+Jacobi converged after 332 iterations
+Time step 297 time 0.29700000 Jacobi iterations 332 RMS residual 9.8398077279140291e-11
+Jacobi converged after 332 iterations
+Time step 298 time 0.29800000 Jacobi iterations 332 RMS residual 9.8393717795875138e-11
+Jacobi converged after 332 iterations
+Time step 299 time 0.29900000 Jacobi iterations 332 RMS residual 9.8389337778089919e-11
+Jacobi converged after 332 iterations
+Time step 300 time 0.30000000 Jacobi iterations 332 RMS residual 9.8385551400601948e-11
+Jacobi converged after 332 iterations
+Time step 301 time 0.30100000 Jacobi iterations 332 RMS residual 9.8381649999469942e-11
+Jacobi converged after 332 iterations
+Time step 302 time 0.30200000 Jacobi iterations 332 RMS residual 9.8377747886226638e-11
+Jacobi converged after 332 iterations
+Time step 303 time 0.30300000 Jacobi iterations 332 RMS residual 9.8373311594008218e-11
+Jacobi converged after 332 iterations
+Time step 304 time 0.30400000 Jacobi iterations 332 RMS residual 9.8369100881629663e-11
+Jacobi converged after 332 iterations
+Time step 305 time 0.30500000 Jacobi iterations 332 RMS residual 9.8364917039796911e-11
+Jacobi converged after 332 iterations
+Time step 306 time 0.30600000 Jacobi iterations 332 RMS residual 9.8360872664247780e-11
+Jacobi converged after 332 iterations
+Time step 307 time 0.30700000 Jacobi iterations 332 RMS residual 9.8356812086509074e-11
+Jacobi converged after 332 iterations
+Time step 308 time 0.30800000 Jacobi iterations 332 RMS residual 9.8352645017973688e-11
+Jacobi converged after 332 iterations
+Time step 309 time 0.30900000 Jacobi iterations 332 RMS residual 9.8349551913729212e-11
+Jacobi converged after 332 iterations
+Time step 310 time 0.31000000 Jacobi iterations 332 RMS residual 9.8344891847969321e-11
+Jacobi converged after 332 iterations
+Time step 311 time 0.31100000 Jacobi iterations 332 RMS residual 9.8340950667843977e-11
+Jacobi converged after 332 iterations
+Time step 312 time 0.31200000 Jacobi iterations 332 RMS residual 9.8336859593397396e-11
+Jacobi converged after 332 iterations
+Time step 313 time 0.31300000 Jacobi iterations 332 RMS residual 9.8332666249344664e-11
+Jacobi converged after 332 iterations
+Time step 314 time 0.31400000 Jacobi iterations 332 RMS residual 9.8328796647679396e-11
+Jacobi converged after 332 iterations
+Time step 315 time 0.31500000 Jacobi iterations 332 RMS residual 9.8324290565067883e-11
+Jacobi converged after 332 iterations
+Time step 316 time 0.31600000 Jacobi iterations 332 RMS residual 9.8320324221208409e-11
+Jacobi converged after 332 iterations
+Time step 317 time 0.31700000 Jacobi iterations 332 RMS residual 9.8316464058212878e-11
+Jacobi converged after 332 iterations
+Time step 318 time 0.31800000 Jacobi iterations 332 RMS residual 9.8312788548289019e-11
+Jacobi converged after 332 iterations
+Time step 319 time 0.31900000 Jacobi iterations 332 RMS residual 9.8308907084311331e-11
+Jacobi converged after 332 iterations
+Time step 320 time 0.32000000 Jacobi iterations 332 RMS residual 9.8305164557883157e-11
+Jacobi converged after 332 iterations
+Time step 321 time 0.32100000 Jacobi iterations 332 RMS residual 9.8300983313806557e-11
+Jacobi converged after 332 iterations
+Time step 322 time 0.32200000 Jacobi iterations 332 RMS residual 9.8297403246145200e-11
+Jacobi converged after 332 iterations
+Time step 323 time 0.32300000 Jacobi iterations 332 RMS residual 9.8293207406343455e-11
+Jacobi converged after 332 iterations
+Time step 324 time 0.32400000 Jacobi iterations 332 RMS residual 9.8289275871989431e-11
+Jacobi converged after 332 iterations
+Time step 325 time 0.32500000 Jacobi iterations 332 RMS residual 9.8285282870174508e-11
+Jacobi converged after 332 iterations
+Time step 326 time 0.32600000 Jacobi iterations 332 RMS residual 9.8281169166168596e-11
+Jacobi converged after 332 iterations
+Time step 327 time 0.32700000 Jacobi iterations 332 RMS residual 9.8277041903220199e-11
+Jacobi converged after 332 iterations
+Time step 328 time 0.32800000 Jacobi iterations 332 RMS residual 9.8273190192884360e-11
+Jacobi converged after 332 iterations
+Time step 329 time 0.32900000 Jacobi iterations 332 RMS residual 9.8269496738208904e-11
+Jacobi converged after 332 iterations
+Time step 330 time 0.33000000 Jacobi iterations 332 RMS residual 9.8265710872450869e-11
+Jacobi converged after 332 iterations
+Time step 331 time 0.33100000 Jacobi iterations 332 RMS residual 9.8261775326847096e-11
+Jacobi converged after 332 iterations
+Time step 332 time 0.33200000 Jacobi iterations 332 RMS residual 9.8257874723935669e-11
+Jacobi converged after 332 iterations
+Time step 333 time 0.33300000 Jacobi iterations 332 RMS residual 9.8253866692844638e-11
+Jacobi converged after 332 iterations
+Time step 334 time 0.33400000 Jacobi iterations 332 RMS residual 9.8249947891847653e-11
+Jacobi converged after 332 iterations
+Time step 335 time 0.33500000 Jacobi iterations 332 RMS residual 9.8246205173226791e-11
+Jacobi converged after 332 iterations
+Time step 336 time 0.33600000 Jacobi iterations 332 RMS residual 9.8242180823856490e-11
+Jacobi converged after 332 iterations
+Time step 337 time 0.33700000 Jacobi iterations 332 RMS residual 9.8238081197052890e-11
+Jacobi converged after 332 iterations
+Time step 338 time 0.33800000 Jacobi iterations 332 RMS residual 9.8234216059283269e-11
+Jacobi converged after 332 iterations
+Time step 339 time 0.33900000 Jacobi iterations 332 RMS residual 9.8230341469069183e-11
+Jacobi converged after 332 iterations
+Time step 340 time 0.34000000 Jacobi iterations 332 RMS residual 9.8226160139013724e-11
+Jacobi converged after 332 iterations
+Time step 341 time 0.34100000 Jacobi iterations 332 RMS residual 9.8222583657634484e-11
+Jacobi converged after 332 iterations
+Time step 342 time 0.34200000 Jacobi iterations 332 RMS residual 9.8218780053134778e-11
+Jacobi converged after 332 iterations
+Time step 343 time 0.34300000 Jacobi iterations 332 RMS residual 9.8214861133673044e-11
+Jacobi converged after 332 iterations
+Time step 344 time 0.34400000 Jacobi iterations 332 RMS residual 9.8210839636018309e-11
+Jacobi converged after 332 iterations
+Time step 345 time 0.34500000 Jacobi iterations 332 RMS residual 9.8206646098116059e-11
+Jacobi converged after 332 iterations
+Time step 346 time 0.34600000 Jacobi iterations 332 RMS residual 9.8202747207533577e-11
+Jacobi converged after 332 iterations
+Time step 347 time 0.34700000 Jacobi iterations 332 RMS residual 9.8198765606916231e-11
+Jacobi converged after 332 iterations
+Time step 348 time 0.34800000 Jacobi iterations 332 RMS residual 9.8195106658865591e-11
+Jacobi converged after 332 iterations
+Time step 349 time 0.34900000 Jacobi iterations 332 RMS residual 9.8191528326640133e-11
+Jacobi converged after 332 iterations
+Time step 350 time 0.35000000 Jacobi iterations 332 RMS residual 9.8187340531108853e-11
+Jacobi converged after 332 iterations
+Time step 351 time 0.35100000 Jacobi iterations 332 RMS residual 9.8184107436877266e-11
+Jacobi converged after 332 iterations
+Time step 352 time 0.35200000 Jacobi iterations 332 RMS residual 9.8180109351118262e-11
+Jacobi converged after 332 iterations
+Time step 353 time 0.35300000 Jacobi iterations 332 RMS residual 9.8175892891786208e-11
+Jacobi converged after 332 iterations
+Time step 354 time 0.35400000 Jacobi iterations 332 RMS residual 9.8172624509110136e-11
+Jacobi converged after 332 iterations
+Time step 355 time 0.35500000 Jacobi iterations 332 RMS residual 9.8168855909294742e-11
+Jacobi converged after 332 iterations
+Time step 356 time 0.35600000 Jacobi iterations 332 RMS residual 9.8165195830618757e-11
+Jacobi converged after 332 iterations
+Time step 357 time 0.35700000 Jacobi iterations 332 RMS residual 9.8161622106613790e-11
+Jacobi converged after 332 iterations
+Time step 358 time 0.35800000 Jacobi iterations 332 RMS residual 9.8158011598062526e-11
+Jacobi converged after 332 iterations
+Time step 359 time 0.35900000 Jacobi iterations 332 RMS residual 9.8154278310928862e-11
+Jacobi converged after 332 iterations
+Time step 360 time 0.36000000 Jacobi iterations 332 RMS residual 9.8150328276962649e-11
+Jacobi converged after 332 iterations
+Time step 361 time 0.36100000 Jacobi iterations 332 RMS residual 9.8146432979215104e-11
+Jacobi converged after 332 iterations
+Time step 362 time 0.36200000 Jacobi iterations 332 RMS residual 9.8142221161888842e-11
+Jacobi converged after 332 iterations
+Time step 363 time 0.36300000 Jacobi iterations 332 RMS residual 9.8138523868794987e-11
+Jacobi converged after 332 iterations
+Time step 364 time 0.36400000 Jacobi iterations 332 RMS residual 9.8134309812579829e-11
+Jacobi converged after 332 iterations
+Time step 365 time 0.36500000 Jacobi iterations 332 RMS residual 9.8130413101834529e-11
+Jacobi converged after 332 iterations
+Time step 366 time 0.36600000 Jacobi iterations 332 RMS residual 9.8126181305698399e-11
+Jacobi converged after 332 iterations
+Time step 367 time 0.36700000 Jacobi iterations 332 RMS residual 9.8122813371144510e-11
+Jacobi converged after 332 iterations
+Time step 368 time 0.36800000 Jacobi iterations 332 RMS residual 9.8118684960656062e-11
+Jacobi converged after 332 iterations
+Time step 369 time 0.36900000 Jacobi iterations 332 RMS residual 9.8114147439943318e-11
+Jacobi converged after 332 iterations
+Time step 370 time 0.37000000 Jacobi iterations 332 RMS residual 9.8110285440820123e-11
+Jacobi converged after 332 iterations
+Time step 371 time 0.37100000 Jacobi iterations 332 RMS residual 9.8106088039107123e-11
+Jacobi converged after 332 iterations
+Time step 372 time 0.37200000 Jacobi iterations 332 RMS residual 9.8102082511365125e-11
+Jacobi converged after 332 iterations
+Time step 373 time 0.37300000 Jacobi iterations 332 RMS residual 9.8097876172201081e-11
+Jacobi converged after 332 iterations
+Time step 374 time 0.37400000 Jacobi iterations 332 RMS residual 9.8093670207911465e-11
+Jacobi converged after 332 iterations
+Time step 375 time 0.37500000 Jacobi iterations 332 RMS residual 9.8089956336293388e-11
+Jacobi converged after 332 iterations
+Time step 376 time 0.37600000 Jacobi iterations 332 RMS residual 9.8086081423984619e-11
+Jacobi converged after 332 iterations
+Time step 377 time 0.37700000 Jacobi iterations 332 RMS residual 9.8082019970472510e-11
+Jacobi converged after 332 iterations
+Time step 378 time 0.37800000 Jacobi iterations 332 RMS residual 9.8078039810368552e-11
+Jacobi converged after 332 iterations
+Time step 379 time 0.37900000 Jacobi iterations 332 RMS residual 9.8074062429203569e-11
+Jacobi converged after 332 iterations
+Time step 380 time 0.38000000 Jacobi iterations 332 RMS residual 9.8070224736542029e-11
+Jacobi converged after 332 iterations
+Time step 381 time 0.38100000 Jacobi iterations 332 RMS residual 9.8066025407932187e-11
+Jacobi converged after 332 iterations
+Time step 382 time 0.38200000 Jacobi iterations 332 RMS residual 9.8062430261245340e-11
+Jacobi converged after 332 iterations
+Time step 383 time 0.38300000 Jacobi iterations 332 RMS residual 9.8058893214027926e-11
+Jacobi converged after 332 iterations
+Time step 384 time 0.38400000 Jacobi iterations 332 RMS residual 9.8054645414247863e-11
+Jacobi converged after 332 iterations
+Time step 385 time 0.38500000 Jacobi iterations 332 RMS residual 9.8050769958661912e-11
+Jacobi converged after 332 iterations
+Time step 386 time 0.38600000 Jacobi iterations 332 RMS residual 9.8046896625461833e-11
+Jacobi converged after 332 iterations
+Time step 387 time 0.38700000 Jacobi iterations 332 RMS residual 9.8042855444377482e-11
+Jacobi converged after 332 iterations
+Time step 388 time 0.38800000 Jacobi iterations 332 RMS residual 9.8039036916011245e-11
+Jacobi converged after 332 iterations
+Time step 389 time 0.38900000 Jacobi iterations 332 RMS residual 9.8035078535039013e-11
+Jacobi converged after 332 iterations
+Time step 390 time 0.39000000 Jacobi iterations 332 RMS residual 9.8031523777861381e-11
+Jacobi converged after 332 iterations
+Time step 391 time 0.39100000 Jacobi iterations 332 RMS residual 9.8027862112275076e-11
+Jacobi converged after 332 iterations
+Time step 392 time 0.39200000 Jacobi iterations 332 RMS residual 9.8024191788774666e-11
+Jacobi converged after 332 iterations
+Time step 393 time 0.39300000 Jacobi iterations 332 RMS residual 9.8019890690798591e-11
+Jacobi converged after 332 iterations
+Time step 394 time 0.39400000 Jacobi iterations 332 RMS residual 9.8016227835440542e-11
+Jacobi converged after 332 iterations
+Time step 395 time 0.39500000 Jacobi iterations 332 RMS residual 9.8012257205376083e-11
+Jacobi converged after 332 iterations
+Time step 396 time 0.39600000 Jacobi iterations 332 RMS residual 9.8007924331438382e-11
+Jacobi converged after 332 iterations
+Time step 397 time 0.39700000 Jacobi iterations 332 RMS residual 9.8003967102258646e-11
+Jacobi converged after 332 iterations
+Time step 398 time 0.39800000 Jacobi iterations 332 RMS residual 9.8000450899707342e-11
+Jacobi converged after 332 iterations
+Time step 399 time 0.39900000 Jacobi iterations 332 RMS residual 9.7996417969616930e-11
+Jacobi converged after 332 iterations
+Time step 400 time 0.40000000 Jacobi iterations 332 RMS residual 9.7992141432600523e-11
+Jacobi converged after 332 iterations
+Time step 401 time 0.40100000 Jacobi iterations 332 RMS residual 9.7987866567818556e-11
+Jacobi converged after 332 iterations
+Time step 402 time 0.40200000 Jacobi iterations 332 RMS residual 9.7983881769686537e-11
+Jacobi converged after 332 iterations
+Time step 403 time 0.40300000 Jacobi iterations 332 RMS residual 9.7979947924070677e-11
+Jacobi converged after 332 iterations
+Time step 404 time 0.40400000 Jacobi iterations 332 RMS residual 9.7976098859830327e-11
+Jacobi converged after 332 iterations
+Time step 405 time 0.40500000 Jacobi iterations 332 RMS residual 9.7971973326233423e-11
+Jacobi converged after 332 iterations
+Time step 406 time 0.40600000 Jacobi iterations 332 RMS residual 9.7968103600541211e-11
+Jacobi converged after 332 iterations
+Time step 407 time 0.40700000 Jacobi iterations 332 RMS residual 9.7963880588620219e-11
+Jacobi converged after 332 iterations
+Time step 408 time 0.40800000 Jacobi iterations 332 RMS residual 9.7960169325940262e-11
+Jacobi converged after 332 iterations
+Time step 409 time 0.40900000 Jacobi iterations 332 RMS residual 9.7956293902303905e-11
+Jacobi converged after 332 iterations
+Time step 410 time 0.41000000 Jacobi iterations 332 RMS residual 9.7952151811941958e-11
+Jacobi converged after 332 iterations
+Time step 411 time 0.41100000 Jacobi iterations 332 RMS residual 9.7948325820693323e-11
+Jacobi converged after 332 iterations
+Time step 412 time 0.41200000 Jacobi iterations 332 RMS residual 9.7944490543401524e-11
+Jacobi converged after 332 iterations
+Time step 413 time 0.41300000 Jacobi iterations 332 RMS residual 9.7940517913011814e-11
+Jacobi converged after 332 iterations
+Time step 414 time 0.41400000 Jacobi iterations 332 RMS residual 9.7936897095827037e-11
+Jacobi converged after 332 iterations
+Time step 415 time 0.41500000 Jacobi iterations 332 RMS residual 9.7932907399483939e-11
+Jacobi converged after 332 iterations
+Time step 416 time 0.41600000 Jacobi iterations 332 RMS residual 9.7928826555909728e-11
+Jacobi converged after 332 iterations
+Time step 417 time 0.41700000 Jacobi iterations 332 RMS residual 9.7924979783185572e-11
+Jacobi converged after 332 iterations
+Time step 418 time 0.41800000 Jacobi iterations 332 RMS residual 9.7921107996828760e-11
+Jacobi converged after 332 iterations
+Time step 419 time 0.41900000 Jacobi iterations 332 RMS residual 9.7917388476996635e-11
+Jacobi converged after 332 iterations
+Time step 420 time 0.42000000 Jacobi iterations 332 RMS residual 9.7913376492368737e-11
+Jacobi converged after 332 iterations
+Time step 421 time 0.42100000 Jacobi iterations 332 RMS residual 9.7909331261529522e-11
+Jacobi converged after 332 iterations
+Time step 422 time 0.42200000 Jacobi iterations 332 RMS residual 9.7905388631557220e-11
+Jacobi converged after 332 iterations
+Time step 423 time 0.42300000 Jacobi iterations 332 RMS residual 9.7901555605466202e-11
+Jacobi converged after 332 iterations
+Time step 424 time 0.42400000 Jacobi iterations 332 RMS residual 9.7898024243133588e-11
+Jacobi converged after 332 iterations
+Time step 425 time 0.42500000 Jacobi iterations 332 RMS residual 9.7894224761322553e-11
+Jacobi converged after 332 iterations
+Time step 426 time 0.42600000 Jacobi iterations 332 RMS residual 9.7890447222789650e-11
+Jacobi converged after 332 iterations
+Time step 427 time 0.42700000 Jacobi iterations 332 RMS residual 9.7886396053219622e-11
+Jacobi converged after 332 iterations
+Time step 428 time 0.42800000 Jacobi iterations 332 RMS residual 9.7882725882744355e-11
+Jacobi converged after 332 iterations
+Time step 429 time 0.42900000 Jacobi iterations 332 RMS residual 9.7878876041787910e-11
+Jacobi converged after 332 iterations
+Time step 430 time 0.43000000 Jacobi iterations 332 RMS residual 9.7875297210429793e-11
+Jacobi converged after 332 iterations
+Time step 431 time 0.43100000 Jacobi iterations 332 RMS residual 9.7870878896768380e-11
+Jacobi converged after 332 iterations
+Time step 432 time 0.43200000 Jacobi iterations 332 RMS residual 9.7867188703215280e-11
+Jacobi converged after 332 iterations
+Time step 433 time 0.43300000 Jacobi iterations 332 RMS residual 9.7863352820416183e-11
+Jacobi converged after 332 iterations
+Time step 434 time 0.43400000 Jacobi iterations 332 RMS residual 9.7859478679576082e-11
+Jacobi converged after 332 iterations
+Time step 435 time 0.43500000 Jacobi iterations 332 RMS residual 9.7855601536369913e-11
+Jacobi converged after 332 iterations
+Time step 436 time 0.43600000 Jacobi iterations 332 RMS residual 9.7851699046371831e-11
+Jacobi converged after 332 iterations
+Time step 437 time 0.43700000 Jacobi iterations 332 RMS residual 9.7848101297107262e-11
+Jacobi converged after 332 iterations
+Time step 438 time 0.43800000 Jacobi iterations 332 RMS residual 9.7844187412635612e-11
+Jacobi converged after 332 iterations
+Time step 439 time 0.43900000 Jacobi iterations 332 RMS residual 9.7840297068160437e-11
+Jacobi converged after 332 iterations
+Time step 440 time 0.44000000 Jacobi iterations 332 RMS residual 9.7836839777426047e-11
+Jacobi converged after 332 iterations
+Time step 441 time 0.44100000 Jacobi iterations 332 RMS residual 9.7833006843290992e-11
+Jacobi converged after 332 iterations
+Time step 442 time 0.44200000 Jacobi iterations 332 RMS residual 9.7829301993965095e-11
+Jacobi converged after 332 iterations
+Time step 443 time 0.44300000 Jacobi iterations 332 RMS residual 9.7825295429395341e-11
+Jacobi converged after 332 iterations
+Time step 444 time 0.44400000 Jacobi iterations 332 RMS residual 9.7821845218648771e-11
+Jacobi converged after 332 iterations
+Time step 445 time 0.44500000 Jacobi iterations 332 RMS residual 9.7817804783697902e-11
+Jacobi converged after 332 iterations
+Time step 446 time 0.44600000 Jacobi iterations 332 RMS residual 9.7813518754875810e-11
+Jacobi converged after 332 iterations
+Time step 447 time 0.44700000 Jacobi iterations 332 RMS residual 9.7809476029629588e-11
+Jacobi converged after 332 iterations
+Time step 448 time 0.44800000 Jacobi iterations 332 RMS residual 9.7805967731638422e-11
+Jacobi converged after 332 iterations
+Time step 449 time 0.44900000 Jacobi iterations 332 RMS residual 9.7801983520429137e-11
+Jacobi converged after 332 iterations
+Time step 450 time 0.45000000 Jacobi iterations 332 RMS residual 9.7797916847293406e-11
+Jacobi converged after 332 iterations
+Time step 451 time 0.45100000 Jacobi iterations 332 RMS residual 9.7793676512618167e-11
+Jacobi converged after 332 iterations
+Time step 452 time 0.45200000 Jacobi iterations 332 RMS residual 9.7789937793536994e-11
+Jacobi converged after 332 iterations
+Time step 453 time 0.45300000 Jacobi iterations 332 RMS residual 9.7785956380894930e-11
+Jacobi converged after 332 iterations
+Time step 454 time 0.45400000 Jacobi iterations 332 RMS residual 9.7782123507243761e-11
+Jacobi converged after 332 iterations
+Time step 455 time 0.45500000 Jacobi iterations 332 RMS residual 9.7778105153263819e-11
+Jacobi converged after 332 iterations
+Time step 456 time 0.45600000 Jacobi iterations 332 RMS residual 9.7774146381924079e-11
+Jacobi converged after 332 iterations
+Time step 457 time 0.45700000 Jacobi iterations 332 RMS residual 9.7770160723771653e-11
+Jacobi converged after 332 iterations
+Time step 458 time 0.45800000 Jacobi iterations 332 RMS residual 9.7766240350860163e-11
+Jacobi converged after 332 iterations
+Time step 459 time 0.45900000 Jacobi iterations 332 RMS residual 9.7762101409340858e-11
+Jacobi converged after 332 iterations
+Time step 460 time 0.46000000 Jacobi iterations 332 RMS residual 9.7758461496722453e-11
+Jacobi converged after 332 iterations
+Time step 461 time 0.46100000 Jacobi iterations 332 RMS residual 9.7754436425488317e-11
+Jacobi converged after 332 iterations
+Time step 462 time 0.46200000 Jacobi iterations 332 RMS residual 9.7750488734587070e-11
+Jacobi converged after 332 iterations
+Time step 463 time 0.46300000 Jacobi iterations 332 RMS residual 9.7746733545887990e-11
+Jacobi converged after 332 iterations
+Time step 464 time 0.46400000 Jacobi iterations 332 RMS residual 9.7742924844918969e-11
+Jacobi converged after 332 iterations
+Time step 465 time 0.46500000 Jacobi iterations 332 RMS residual 9.7739213468155968e-11
+Jacobi converged after 332 iterations
+Time step 466 time 0.46600000 Jacobi iterations 332 RMS residual 9.7735162643795448e-11
+Jacobi converged after 332 iterations
+Time step 467 time 0.46700000 Jacobi iterations 332 RMS residual 9.7731042018599352e-11
+Jacobi converged after 332 iterations
+Time step 468 time 0.46800000 Jacobi iterations 332 RMS residual 9.7726953103831782e-11
+Jacobi converged after 332 iterations
+Time step 469 time 0.46900000 Jacobi iterations 332 RMS residual 9.7723555483416179e-11
+Jacobi converged after 332 iterations
+Time step 470 time 0.47000000 Jacobi iterations 332 RMS residual 9.7719370895977067e-11
+Jacobi converged after 332 iterations
+Time step 471 time 0.47100000 Jacobi iterations 332 RMS residual 9.7715491359021978e-11
+Jacobi converged after 332 iterations
+Time step 472 time 0.47200000 Jacobi iterations 332 RMS residual 9.7711565617366906e-11
+Jacobi converged after 332 iterations
+Time step 473 time 0.47300000 Jacobi iterations 332 RMS residual 9.7707608577117018e-11
+Jacobi converged after 332 iterations
+Time step 474 time 0.47400000 Jacobi iterations 332 RMS residual 9.7703852180824612e-11
+Jacobi converged after 332 iterations
+Time step 475 time 0.47500000 Jacobi iterations 332 RMS residual 9.7700484841979951e-11
+Jacobi converged after 332 iterations
+Time step 476 time 0.47600000 Jacobi iterations 332 RMS residual 9.7696492272311360e-11
+Jacobi converged after 332 iterations
+Time step 477 time 0.47700000 Jacobi iterations 332 RMS residual 9.7692573246170624e-11
+Jacobi converged after 332 iterations
+Time step 478 time 0.47800000 Jacobi iterations 332 RMS residual 9.7688770741754674e-11
+Jacobi converged after 332 iterations
+Time step 479 time 0.47900000 Jacobi iterations 332 RMS residual 9.7684408247191427e-11
+Jacobi converged after 332 iterations
+Time step 480 time 0.48000000 Jacobi iterations 332 RMS residual 9.7680018405609606e-11
+Jacobi converged after 332 iterations
+Time step 481 time 0.48100000 Jacobi iterations 332 RMS residual 9.7676332315230901e-11
+Jacobi converged after 332 iterations
+Time step 482 time 0.48200000 Jacobi iterations 332 RMS residual 9.7672327624873744e-11
+Jacobi converged after 332 iterations
+Time step 483 time 0.48300000 Jacobi iterations 332 RMS residual 9.7668738874071264e-11
+Jacobi converged after 332 iterations
+Time step 484 time 0.48400000 Jacobi iterations 332 RMS residual 9.7664472681449857e-11
+Jacobi converged after 332 iterations
+Time step 485 time 0.48500000 Jacobi iterations 332 RMS residual 9.7660811566083791e-11
+Jacobi converged after 332 iterations
+Time step 486 time 0.48600000 Jacobi iterations 332 RMS residual 9.7657315883053377e-11
+Jacobi converged after 332 iterations
+Time step 487 time 0.48700000 Jacobi iterations 332 RMS residual 9.7653734912154877e-11
+Jacobi converged after 332 iterations
+Time step 488 time 0.48800000 Jacobi iterations 332 RMS residual 9.7650369618227675e-11
+Jacobi converged after 332 iterations
+Time step 489 time 0.48900000 Jacobi iterations 332 RMS residual 9.7646471830281614e-11
+Jacobi converged after 332 iterations
+Time step 490 time 0.49000000 Jacobi iterations 332 RMS residual 9.7642818765092962e-11
+Jacobi converged after 332 iterations
+Time step 491 time 0.49100000 Jacobi iterations 332 RMS residual 9.7638578020433188e-11
+Jacobi converged after 332 iterations
+Time step 492 time 0.49200000 Jacobi iterations 332 RMS residual 9.7634437506162220e-11
+Jacobi converged after 332 iterations
+Time step 493 time 0.49300000 Jacobi iterations 332 RMS residual 9.7630821471997069e-11
+Jacobi converged after 332 iterations
+Time step 494 time 0.49400000 Jacobi iterations 332 RMS residual 9.7627814469837109e-11
+Jacobi converged after 332 iterations
+Time step 495 time 0.49500000 Jacobi iterations 332 RMS residual 9.7624011528650848e-11
+Jacobi converged after 332 iterations
+Time step 496 time 0.49600000 Jacobi iterations 332 RMS residual 9.7620441211593625e-11
+Jacobi converged after 332 iterations
+Time step 497 time 0.49700000 Jacobi iterations 332 RMS residual 9.7617015610189680e-11
+Jacobi converged after 332 iterations
+Time step 498 time 0.49800000 Jacobi iterations 332 RMS residual 9.7612986409456811e-11
+Jacobi converged after 332 iterations
+Time step 499 time 0.49900000 Jacobi iterations 332 RMS residual 9.7609460174722205e-11
+Jacobi converged after 332 iterations
+Time step 500 time 0.50000000 Jacobi iterations 332 RMS residual 9.7605502601092002e-11
+Jacobi converged after 332 iterations
+Time step 501 time 0.50100000 Jacobi iterations 332 RMS residual 9.7601951807114387e-11
+Jacobi converged after 332 iterations
+Time step 502 time 0.50200000 Jacobi iterations 332 RMS residual 9.7598236610609820e-11
+Jacobi converged after 332 iterations
+Time step 503 time 0.50300000 Jacobi iterations 332 RMS residual 9.7593944523195703e-11
+Jacobi converged after 332 iterations
+Time step 504 time 0.50400000 Jacobi iterations 332 RMS residual 9.7590162118417599e-11
+Jacobi converged after 332 iterations
+Time step 505 time 0.50500000 Jacobi iterations 332 RMS residual 9.7585653530634295e-11
+Jacobi converged after 332 iterations
+Time step 506 time 0.50600000 Jacobi iterations 332 RMS residual 9.7581697721138311e-11
+Jacobi converged after 332 iterations
+Time step 507 time 0.50700000 Jacobi iterations 332 RMS residual 9.7578460220020573e-11
+Jacobi converged after 332 iterations
+Time step 508 time 0.50800000 Jacobi iterations 332 RMS residual 9.7574986529481943e-11
+Jacobi converged after 332 iterations
+Time step 509 time 0.50900000 Jacobi iterations 332 RMS residual 9.7571919736761379e-11
+Jacobi converged after 332 iterations
+Time step 510 time 0.51000000 Jacobi iterations 332 RMS residual 9.7569150626911907e-11
+Jacobi converged after 332 iterations
+Time step 511 time 0.51100000 Jacobi iterations 332 RMS residual 9.7566025104960785e-11
+Jacobi converged after 332 iterations
+Time step 512 time 0.51200000 Jacobi iterations 332 RMS residual 9.7562505579071254e-11
+Jacobi converged after 332 iterations
+Time step 513 time 0.51300000 Jacobi iterations 332 RMS residual 9.7558489522451020e-11
+Jacobi converged after 332 iterations
+Time step 514 time 0.51400000 Jacobi iterations 332 RMS residual 9.7554775472404178e-11
+Jacobi converged after 332 iterations
+Time step 515 time 0.51500000 Jacobi iterations 332 RMS residual 9.7551384943491809e-11
+Jacobi converged after 332 iterations
+Time step 516 time 0.51600000 Jacobi iterations 332 RMS residual 9.7547837989047477e-11
+Jacobi converged after 332 iterations
+Time step 517 time 0.51700000 Jacobi iterations 332 RMS residual 9.7543803786696388e-11
+Jacobi converged after 332 iterations
+Time step 518 time 0.51800000 Jacobi iterations 332 RMS residual 9.7540440146926743e-11
+Jacobi converged after 332 iterations
+Time step 519 time 0.51900000 Jacobi iterations 332 RMS residual 9.7537442956464991e-11
+Jacobi converged after 332 iterations
+Time step 520 time 0.52000000 Jacobi iterations 332 RMS residual 9.7533767088947760e-11
+Jacobi converged after 332 iterations
+Time step 521 time 0.52100000 Jacobi iterations 332 RMS residual 9.7529954170408186e-11
+Jacobi converged after 332 iterations
+Time step 522 time 0.52200000 Jacobi iterations 332 RMS residual 9.7526366656616042e-11
+Jacobi converged after 332 iterations
+Time step 523 time 0.52300000 Jacobi iterations 332 RMS residual 9.7522409248692191e-11
+Jacobi converged after 332 iterations
+Time step 524 time 0.52400000 Jacobi iterations 332 RMS residual 9.7518846900532310e-11
+Jacobi converged after 332 iterations
+Time step 525 time 0.52500000 Jacobi iterations 332 RMS residual 9.7516261004783155e-11
+Jacobi converged after 332 iterations
+Time step 526 time 0.52600000 Jacobi iterations 332 RMS residual 9.7511669704751971e-11
+Jacobi converged after 332 iterations
+Time step 527 time 0.52700000 Jacobi iterations 332 RMS residual 9.7508560079163062e-11
+Jacobi converged after 332 iterations
+Time step 528 time 0.52800000 Jacobi iterations 332 RMS residual 9.7504366785269736e-11
+Jacobi converged after 332 iterations
+Time step 529 time 0.52900000 Jacobi iterations 332 RMS residual 9.7500299612422086e-11
+Jacobi converged after 332 iterations
+Time step 530 time 0.53000000 Jacobi iterations 332 RMS residual 9.7497170471477149e-11
+Jacobi converged after 332 iterations
+Time step 531 time 0.53100000 Jacobi iterations 332 RMS residual 9.7493596738496342e-11
+Jacobi converged after 332 iterations
+Time step 532 time 0.53200000 Jacobi iterations 332 RMS residual 9.7490903128949123e-11
+Jacobi converged after 332 iterations
+Time step 533 time 0.53300000 Jacobi iterations 332 RMS residual 9.7487374254876914e-11
+Jacobi converged after 332 iterations
+Time step 534 time 0.53400000 Jacobi iterations 332 RMS residual 9.7483652252650761e-11
+Jacobi converged after 332 iterations
+Time step 535 time 0.53500000 Jacobi iterations 332 RMS residual 9.7480746553095480e-11
+Jacobi converged after 332 iterations
+Time step 536 time 0.53600000 Jacobi iterations 332 RMS residual 9.7477035407241227e-11
+Jacobi converged after 332 iterations
+Time step 537 time 0.53700000 Jacobi iterations 332 RMS residual 9.7473707433616932e-11
+Jacobi converged after 332 iterations
+Time step 538 time 0.53800000 Jacobi iterations 332 RMS residual 9.7469617835340664e-11
+Jacobi converged after 332 iterations
+Time step 539 time 0.53900000 Jacobi iterations 332 RMS residual 9.7465040526523976e-11
+Jacobi converged after 332 iterations
+Time step 540 time 0.54000000 Jacobi iterations 332 RMS residual 9.7461963304909392e-11
+Jacobi converged after 332 iterations
+Time step 541 time 0.54100000 Jacobi iterations 332 RMS residual 9.7458370490270952e-11
+Jacobi converged after 332 iterations
+Time step 542 time 0.54200000 Jacobi iterations 332 RMS residual 9.7454760265857275e-11
+Jacobi converged after 332 iterations
+Time step 543 time 0.54300000 Jacobi iterations 332 RMS residual 9.7450810951753366e-11
+Jacobi converged after 332 iterations
+Time step 544 time 0.54400000 Jacobi iterations 332 RMS residual 9.7447169980480830e-11
+Jacobi converged after 332 iterations
+Time step 545 time 0.54500000 Jacobi iterations 332 RMS residual 9.7443394102813105e-11
+Jacobi converged after 332 iterations
+Time step 546 time 0.54600000 Jacobi iterations 332 RMS residual 9.7439904640631685e-11
+Jacobi converged after 332 iterations
+Time step 547 time 0.54700000 Jacobi iterations 332 RMS residual 9.7436840327718128e-11
+Jacobi converged after 332 iterations
+Time step 548 time 0.54800000 Jacobi iterations 332 RMS residual 9.7434417014198623e-11
+Jacobi converged after 332 iterations
+Time step 549 time 0.54900000 Jacobi iterations 332 RMS residual 9.7431010176839513e-11
+Jacobi converged after 332 iterations
+Time step 550 time 0.55000000 Jacobi iterations 332 RMS residual 9.7428215888967686e-11
+Jacobi converged after 332 iterations
+Time step 551 time 0.55100000 Jacobi iterations 332 RMS residual 9.7425806815358795e-11
+Jacobi converged after 332 iterations
+Time step 552 time 0.55200000 Jacobi iterations 332 RMS residual 9.7422361364951334e-11
+Jacobi converged after 332 iterations
+Time step 553 time 0.55300000 Jacobi iterations 332 RMS residual 9.7416519427865633e-11
+Jacobi converged after 332 iterations
+Time step 554 time 0.55400000 Jacobi iterations 332 RMS residual 9.7412322587410136e-11
+Jacobi converged after 332 iterations
+Time step 555 time 0.55500000 Jacobi iterations 332 RMS residual 9.7407448112058574e-11
+Jacobi converged after 332 iterations
+Time step 556 time 0.55600000 Jacobi iterations 332 RMS residual 9.7404232636672214e-11
+Jacobi converged after 332 iterations
+Time step 557 time 0.55700000 Jacobi iterations 332 RMS residual 9.7400778020024186e-11
+Jacobi converged after 332 iterations
+Time step 558 time 0.55800000 Jacobi iterations 332 RMS residual 9.7397446617414983e-11
+Jacobi converged after 332 iterations
+Time step 559 time 0.55900000 Jacobi iterations 332 RMS residual 9.7393470349356332e-11
+Jacobi converged after 332 iterations
+Time step 560 time 0.56000000 Jacobi iterations 332 RMS residual 9.7391372740147308e-11
+Jacobi converged after 332 iterations
+Time step 561 time 0.56100000 Jacobi iterations 332 RMS residual 9.7388451809013817e-11
+Jacobi converged after 332 iterations
+Time step 562 time 0.56200000 Jacobi iterations 332 RMS residual 9.7384768179114152e-11
+Jacobi converged after 332 iterations
+Time step 563 time 0.56300000 Jacobi iterations 332 RMS residual 9.7382580386136900e-11
+Jacobi converged after 332 iterations
+Time step 564 time 0.56400000 Jacobi iterations 332 RMS residual 9.7379363830207581e-11
+Jacobi converged after 332 iterations
+Time step 565 time 0.56500000 Jacobi iterations 332 RMS residual 9.7375561237154033e-11
+Jacobi converged after 332 iterations
+Time step 566 time 0.56600000 Jacobi iterations 332 RMS residual 9.7372053367194416e-11
+Jacobi converged after 332 iterations
+Time step 567 time 0.56700000 Jacobi iterations 332 RMS residual 9.7368407577713771e-11
+Jacobi converged after 332 iterations
+Time step 568 time 0.56800000 Jacobi iterations 332 RMS residual 9.7366697771331751e-11
+Jacobi converged after 332 iterations
+Time step 569 time 0.56900000 Jacobi iterations 332 RMS residual 9.7362137434478516e-11
+Jacobi converged after 332 iterations
+Time step 570 time 0.57000000 Jacobi iterations 332 RMS residual 9.7359361289100050e-11
+Jacobi converged after 332 iterations
+Time step 571 time 0.57100000 Jacobi iterations 332 RMS residual 9.7356259121670312e-11
+Jacobi converged after 332 iterations
+Time step 572 time 0.57200000 Jacobi iterations 332 RMS residual 9.7353562004404808e-11
+Jacobi converged after 332 iterations
+Time step 573 time 0.57300000 Jacobi iterations 332 RMS residual 9.7350882838121728e-11
+Jacobi converged after 332 iterations
+Time step 574 time 0.57400000 Jacobi iterations 332 RMS residual 9.7345759161492997e-11
+Jacobi converged after 332 iterations
+Time step 575 time 0.57500000 Jacobi iterations 332 RMS residual 9.7342065978143950e-11
+Jacobi converged after 332 iterations
+Time step 576 time 0.57600000 Jacobi iterations 332 RMS residual 9.7339077474878509e-11
+Jacobi converged after 332 iterations
+Time step 577 time 0.57700000 Jacobi iterations 332 RMS residual 9.7336135868584978e-11
+Jacobi converged after 332 iterations
+Time step 578 time 0.57800000 Jacobi iterations 332 RMS residual 9.7333518634934484e-11
+Jacobi converged after 332 iterations
+Time step 579 time 0.57900000 Jacobi iterations 332 RMS residual 9.7330165051895243e-11
+Jacobi converged after 332 iterations
+Time step 580 time 0.58000000 Jacobi iterations 332 RMS residual 9.7327192094767274e-11
+Jacobi converged after 332 iterations
+Time step 581 time 0.58100000 Jacobi iterations 332 RMS residual 9.7323241253618458e-11
+Jacobi converged after 332 iterations
+Time step 582 time 0.58200000 Jacobi iterations 332 RMS residual 9.7320100728146206e-11
+Jacobi converged after 332 iterations
+Time step 583 time 0.58300000 Jacobi iterations 332 RMS residual 9.7317054353419597e-11
+Jacobi converged after 332 iterations
+Time step 584 time 0.58400000 Jacobi iterations 332 RMS residual 9.7312440835541571e-11
+Jacobi converged after 332 iterations
+Time step 585 time 0.58500000 Jacobi iterations 332 RMS residual 9.7307550758766254e-11
+Jacobi converged after 332 iterations
+Time step 586 time 0.58600000 Jacobi iterations 332 RMS residual 9.7302792142799742e-11
+Jacobi converged after 332 iterations
+Time step 587 time 0.58700000 Jacobi iterations 332 RMS residual 9.7299038319920248e-11
+Jacobi converged after 332 iterations
+Time step 588 time 0.58800000 Jacobi iterations 332 RMS residual 9.7296396111472168e-11
+Jacobi converged after 332 iterations
+Time step 589 time 0.58900000 Jacobi iterations 332 RMS residual 9.7293512648306326e-11
+Jacobi converged after 332 iterations
+Time step 590 time 0.59000000 Jacobi iterations 332 RMS residual 9.7290022987604648e-11
+Jacobi converged after 332 iterations
+Time step 591 time 0.59100000 Jacobi iterations 332 RMS residual 9.7288355237547901e-11
+Jacobi converged after 332 iterations
+Time step 592 time 0.59200000 Jacobi iterations 332 RMS residual 9.7284401591919564e-11
+Jacobi converged after 332 iterations
+Time step 593 time 0.59300000 Jacobi iterations 332 RMS residual 9.7280340655124035e-11
+Jacobi converged after 332 iterations
+Time step 594 time 0.59400000 Jacobi iterations 332 RMS residual 9.7276831006196732e-11
+Jacobi converged after 332 iterations
+Time step 595 time 0.59500000 Jacobi iterations 332 RMS residual 9.7272930024109215e-11
+Jacobi converged after 332 iterations
+Time step 596 time 0.59600000 Jacobi iterations 332 RMS residual 9.7269918661860032e-11
+Jacobi converged after 332 iterations
+Time step 597 time 0.59700000 Jacobi iterations 332 RMS residual 9.7264906540077800e-11
+Jacobi converged after 332 iterations
+Time step 598 time 0.59800000 Jacobi iterations 332 RMS residual 9.7260286383085817e-11
+Jacobi converged after 332 iterations
+Time step 599 time 0.59900000 Jacobi iterations 332 RMS residual 9.7255051677840353e-11
+Jacobi converged after 332 iterations
+Time step 600 time 0.60000000 Jacobi iterations 332 RMS residual 9.7250308854111840e-11
+Jacobi converged after 332 iterations
+Time step 601 time 0.60100000 Jacobi iterations 332 RMS residual 9.7246781924333709e-11
+Jacobi converged after 332 iterations
+Time step 602 time 0.60200000 Jacobi iterations 332 RMS residual 9.7246089100304539e-11
+Jacobi converged after 332 iterations
+Time step 603 time 0.60300000 Jacobi iterations 332 RMS residual 9.7239304351842273e-11
+Jacobi converged after 332 iterations
+Time step 604 time 0.60400000 Jacobi iterations 332 RMS residual 9.7233059228633779e-11
+Jacobi converged after 332 iterations
+Time step 605 time 0.60500000 Jacobi iterations 332 RMS residual 9.7230453426876655e-11
+Jacobi converged after 332 iterations
+Time step 606 time 0.60600000 Jacobi iterations 332 RMS residual 9.7224970070805149e-11
+Jacobi converged after 332 iterations
+Time step 607 time 0.60700000 Jacobi iterations 332 RMS residual 9.7221867071811090e-11
+Jacobi converged after 332 iterations
+Time step 608 time 0.60800000 Jacobi iterations 332 RMS residual 9.7218243530802770e-11
+Jacobi converged after 332 iterations
+Time step 609 time 0.60900000 Jacobi iterations 332 RMS residual 9.7215092208442547e-11
+Jacobi converged after 332 iterations
+Time step 610 time 0.61000000 Jacobi iterations 332 RMS residual 9.7210943086997417e-11
+Jacobi converged after 332 iterations
+Time step 611 time 0.61100000 Jacobi iterations 332 RMS residual 9.7208765370536109e-11
+Jacobi converged after 332 iterations
+Time step 612 time 0.61200000 Jacobi iterations 332 RMS residual 9.7205779859769285e-11
+Jacobi converged after 332 iterations
+Time step 613 time 0.61300000 Jacobi iterations 332 RMS residual 9.7203178057730638e-11
+Jacobi converged after 332 iterations
+Time step 614 time 0.61400000 Jacobi iterations 332 RMS residual 9.7200383983307366e-11
+Jacobi converged after 332 iterations
+Time step 615 time 0.61500000 Jacobi iterations 332 RMS residual 9.7197853715310605e-11
+Jacobi converged after 332 iterations
+Time step 616 time 0.61600000 Jacobi iterations 332 RMS residual 9.7195651506328124e-11
+Jacobi converged after 332 iterations
+Time step 617 time 0.61700000 Jacobi iterations 332 RMS residual 9.7192822550057184e-11
+Jacobi converged after 332 iterations
+Time step 618 time 0.61800000 Jacobi iterations 332 RMS residual 9.7187548035957201e-11
+Jacobi converged after 332 iterations
+Time step 619 time 0.61900000 Jacobi iterations 332 RMS residual 9.7184356020278011e-11
+Jacobi converged after 332 iterations
+Time step 620 time 0.62000000 Jacobi iterations 332 RMS residual 9.7180376967988936e-11
+Jacobi converged after 332 iterations
+Time step 621 time 0.62100000 Jacobi iterations 332 RMS residual 9.7177832037790725e-11
+Jacobi converged after 332 iterations
+Time step 622 time 0.62200000 Jacobi iterations 332 RMS residual 9.7175108023026667e-11
+Jacobi converged after 332 iterations
+Time step 623 time 0.62300000 Jacobi iterations 332 RMS residual 9.7171588435821274e-11
+Jacobi converged after 332 iterations
+Time step 624 time 0.62400000 Jacobi iterations 332 RMS residual 9.7168320991800229e-11
+Jacobi converged after 332 iterations
+Time step 625 time 0.62500000 Jacobi iterations 332 RMS residual 9.7166751588149511e-11
+Jacobi converged after 332 iterations
+Time step 626 time 0.62600000 Jacobi iterations 332 RMS residual 9.7166165147818702e-11
+Jacobi converged after 332 iterations
+Time step 627 time 0.62700000 Jacobi iterations 332 RMS residual 9.7162715993927403e-11
+Jacobi converged after 332 iterations
+Time step 628 time 0.62800000 Jacobi iterations 332 RMS residual 9.7160103837121338e-11
+Jacobi converged after 332 iterations
+Time step 629 time 0.62900000 Jacobi iterations 332 RMS residual 9.7157153512376333e-11
+Jacobi converged after 332 iterations
+Time step 630 time 0.63000000 Jacobi iterations 332 RMS residual 9.7152985092582403e-11
+Jacobi converged after 332 iterations
+Time step 631 time 0.63100000 Jacobi iterations 332 RMS residual 9.7147548738117160e-11
+Jacobi converged after 332 iterations
+Time step 632 time 0.63200000 Jacobi iterations 332 RMS residual 9.7146568168190949e-11
+Jacobi converged after 332 iterations
+Time step 633 time 0.63300000 Jacobi iterations 332 RMS residual 9.7143303765183413e-11
+Jacobi converged after 332 iterations
+Time step 634 time 0.63400000 Jacobi iterations 332 RMS residual 9.7141272724704939e-11
+Jacobi converged after 332 iterations
+Time step 635 time 0.63500000 Jacobi iterations 332 RMS residual 9.7137011847063631e-11
+Jacobi converged after 332 iterations
+Time step 636 time 0.63600000 Jacobi iterations 332 RMS residual 9.7132388789628177e-11
+Jacobi converged after 332 iterations
+Time step 637 time 0.63700000 Jacobi iterations 332 RMS residual 9.7131139431286553e-11
+Jacobi converged after 332 iterations
+Time step 638 time 0.63800000 Jacobi iterations 332 RMS residual 9.7131402732426621e-11
+Jacobi converged after 332 iterations
+Time step 639 time 0.63900000 Jacobi iterations 332 RMS residual 9.7126992170593930e-11
+Jacobi converged after 332 iterations
+Time step 640 time 0.64000000 Jacobi iterations 332 RMS residual 9.7122782558535252e-11
+Jacobi converged after 332 iterations
+Time step 641 time 0.64100000 Jacobi iterations 332 RMS residual 9.7120251723752113e-11
+Jacobi converged after 332 iterations
+Time step 642 time 0.64200000 Jacobi iterations 332 RMS residual 9.7114851266310414e-11
+Jacobi converged after 332 iterations
+Time step 643 time 0.64300000 Jacobi iterations 332 RMS residual 9.7109777113726873e-11
+Jacobi converged after 332 iterations
+Time step 644 time 0.64400000 Jacobi iterations 332 RMS residual 9.7106689435929129e-11
+Jacobi converged after 332 iterations
+Time step 645 time 0.64500000 Jacobi iterations 332 RMS residual 9.7104316389904923e-11
+Jacobi converged after 332 iterations
+Time step 646 time 0.64600000 Jacobi iterations 332 RMS residual 9.7102925581445513e-11
+Jacobi converged after 332 iterations
+Time step 647 time 0.64700000 Jacobi iterations 332 RMS residual 9.7101322027102657e-11
+Jacobi converged after 332 iterations
+Time step 648 time 0.64800000 Jacobi iterations 332 RMS residual 9.7097120565159429e-11
+Jacobi converged after 332 iterations
+Time step 649 time 0.64900000 Jacobi iterations 332 RMS residual 9.7094541049120158e-11
+Jacobi converged after 332 iterations
+Time step 650 time 0.65000000 Jacobi iterations 332 RMS residual 9.7091047528805025e-11
+Jacobi converged after 332 iterations
+Time step 651 time 0.65100000 Jacobi iterations 332 RMS residual 9.7090115963582107e-11
+Jacobi converged after 332 iterations
+Time step 652 time 0.65200000 Jacobi iterations 332 RMS residual 9.7089178226230383e-11
+Jacobi converged after 332 iterations
+Time step 653 time 0.65300000 Jacobi iterations 332 RMS residual 9.7086359171269538e-11
+Jacobi converged after 332 iterations
+Time step 654 time 0.65400000 Jacobi iterations 332 RMS residual 9.7083831424131027e-11
+Jacobi converged after 332 iterations
+Time step 655 time 0.65500000 Jacobi iterations 332 RMS residual 9.7081945846000711e-11
+Jacobi converged after 332 iterations
+Time step 656 time 0.65600000 Jacobi iterations 332 RMS residual 9.7076638379056330e-11
+Jacobi converged after 332 iterations
+Time step 657 time 0.65700000 Jacobi iterations 332 RMS residual 9.7073814634888480e-11
+Jacobi converged after 332 iterations
+Time step 658 time 0.65800000 Jacobi iterations 332 RMS residual 9.7069506620918222e-11
+Jacobi converged after 332 iterations
+Time step 659 time 0.65900000 Jacobi iterations 332 RMS residual 9.7067790596466612e-11
+Jacobi converged after 332 iterations
+Time step 660 time 0.66000000 Jacobi iterations 332 RMS residual 9.7068608923951508e-11
+Jacobi converged after 332 iterations
+Time step 661 time 0.66100000 Jacobi iterations 332 RMS residual 9.7066070840948556e-11
+Jacobi converged after 332 iterations
+Time step 662 time 0.66200000 Jacobi iterations 332 RMS residual 9.7067431981213757e-11
+Jacobi converged after 332 iterations
+Time step 663 time 0.66300000 Jacobi iterations 332 RMS residual 9.7066053072487398e-11
+Jacobi converged after 332 iterations
+Time step 664 time 0.66400000 Jacobi iterations 332 RMS residual 9.7060494827736142e-11
+Jacobi converged after 332 iterations
+Time step 665 time 0.66500000 Jacobi iterations 332 RMS residual 9.7058128755505016e-11
+Jacobi converged after 332 iterations
+Time step 666 time 0.66600000 Jacobi iterations 332 RMS residual 9.7053451624873288e-11
+Jacobi converged after 332 iterations
+Time step 667 time 0.66700000 Jacobi iterations 332 RMS residual 9.7058237192561012e-11
+Jacobi converged after 332 iterations
+Time step 668 time 0.66800000 Jacobi iterations 332 RMS residual 9.7055471205695483e-11
+Jacobi converged after 332 iterations
+Time step 669 time 0.66900000 Jacobi iterations 332 RMS residual 9.7054344634680152e-11
+Jacobi converged after 332 iterations
+Time step 670 time 0.67000000 Jacobi iterations 332 RMS residual 9.7049388109643255e-11
+Jacobi converged after 332 iterations
+Time step 671 time 0.67100000 Jacobi iterations 332 RMS residual 9.7047767765519210e-11
+Jacobi converged after 332 iterations
+Time step 672 time 0.67200000 Jacobi iterations 332 RMS residual 9.7045878985762913e-11
+Jacobi converged after 332 iterations
+Time step 673 time 0.67300000 Jacobi iterations 332 RMS residual 9.7038629523411870e-11
+Jacobi converged after 332 iterations
+Time step 674 time 0.67400000 Jacobi iterations 332 RMS residual 9.7036169010934798e-11
+Jacobi converged after 332 iterations
+Time step 675 time 0.67500000 Jacobi iterations 332 RMS residual 9.7032261586206957e-11
+Jacobi converged after 332 iterations
+Time step 676 time 0.67600000 Jacobi iterations 332 RMS residual 9.7026571915714714e-11
+Jacobi converged after 332 iterations
+Time step 677 time 0.67700000 Jacobi iterations 332 RMS residual 9.7023099722369181e-11
+Jacobi converged after 332 iterations
+Time step 678 time 0.67800000 Jacobi iterations 332 RMS residual 9.7018918392993083e-11
+Jacobi converged after 332 iterations
+Time step 679 time 0.67900000 Jacobi iterations 332 RMS residual 9.7016272085733650e-11
+Jacobi converged after 332 iterations
+Time step 680 time 0.68000000 Jacobi iterations 332 RMS residual 9.7015397586150965e-11
+Jacobi converged after 332 iterations
+Time step 681 time 0.68100000 Jacobi iterations 332 RMS residual 9.7011935943184650e-11
+Jacobi converged after 332 iterations
+Time step 682 time 0.68200000 Jacobi iterations 332 RMS residual 9.7010208418345018e-11
+Jacobi converged after 332 iterations
+Time step 683 time 0.68300000 Jacobi iterations 332 RMS residual 9.7008268153371297e-11
+Jacobi converged after 332 iterations
+Time step 684 time 0.68400000 Jacobi iterations 332 RMS residual 9.7006437832589470e-11
+Jacobi converged after 332 iterations
+Time step 685 time 0.68500000 Jacobi iterations 332 RMS residual 9.7003349292343958e-11
+Jacobi converged after 332 iterations
+Time step 686 time 0.68600000 Jacobi iterations 332 RMS residual 9.7001309522752893e-11
+Jacobi converged after 332 iterations
+Time step 687 time 0.68700000 Jacobi iterations 332 RMS residual 9.6994314227389677e-11
+Jacobi converged after 332 iterations
+Time step 688 time 0.68800000 Jacobi iterations 332 RMS residual 9.6995064694739750e-11
+Jacobi converged after 332 iterations
+Time step 689 time 0.68900000 Jacobi iterations 332 RMS residual 9.6991927024145053e-11
+Jacobi converged after 332 iterations
+Time step 690 time 0.69000000 Jacobi iterations 332 RMS residual 9.6991941014944370e-11
+Jacobi converged after 332 iterations
+Time step 691 time 0.69100000 Jacobi iterations 332 RMS residual 9.6987665740688884e-11
+Jacobi converged after 332 iterations
+Time step 692 time 0.69200000 Jacobi iterations 332 RMS residual 9.6986077530588887e-11
+Jacobi converged after 332 iterations
+Time step 693 time 0.69300000 Jacobi iterations 332 RMS residual 9.6983773023531955e-11
+Jacobi converged after 332 iterations
+Time step 694 time 0.69400000 Jacobi iterations 332 RMS residual 9.6980662916355302e-11
+Jacobi converged after 332 iterations
+Time step 695 time 0.69500000 Jacobi iterations 332 RMS residual 9.6978751343419548e-11
+Jacobi converged after 332 iterations
+Time step 696 time 0.69600000 Jacobi iterations 332 RMS residual 9.6976884988941386e-11
+Jacobi converged after 332 iterations
+Time step 697 time 0.69700000 Jacobi iterations 332 RMS residual 9.6978328637354412e-11
+Jacobi converged after 332 iterations
+Time step 698 time 0.69800000 Jacobi iterations 332 RMS residual 9.6978552352530407e-11
+Jacobi converged after 332 iterations
+Time step 699 time 0.69900000 Jacobi iterations 332 RMS residual 9.6981520381612741e-11
+Jacobi converged after 332 iterations
+Time step 700 time 0.70000000 Jacobi iterations 332 RMS residual 9.6979699145678770e-11
+Jacobi converged after 332 iterations
+Time step 701 time 0.70100000 Jacobi iterations 332 RMS residual 9.6975661770201472e-11
+Jacobi converged after 332 iterations
+Time step 702 time 0.70200000 Jacobi iterations 332 RMS residual 9.6972625793355516e-11
+Jacobi converged after 332 iterations
+Time step 703 time 0.70300000 Jacobi iterations 332 RMS residual 9.6971113134658947e-11
+Jacobi converged after 332 iterations
+Time step 704 time 0.70400000 Jacobi iterations 332 RMS residual 9.6969918396346092e-11
+Jacobi converged after 332 iterations
+Time step 705 time 0.70500000 Jacobi iterations 332 RMS residual 9.6965145747759264e-11
+Jacobi converged after 332 iterations
+Time step 706 time 0.70600000 Jacobi iterations 332 RMS residual 9.6964905972422724e-11
+Jacobi converged after 332 iterations
+Time step 707 time 0.70700000 Jacobi iterations 332 RMS residual 9.6963592071303679e-11
+Jacobi converged after 332 iterations
+Time step 708 time 0.70800000 Jacobi iterations 332 RMS residual 9.6965133553289690e-11
+Jacobi converged after 332 iterations
+Time step 709 time 0.70900000 Jacobi iterations 332 RMS residual 9.6966315885795136e-11
+Jacobi converged after 332 iterations
+Time step 710 time 0.71000000 Jacobi iterations 332 RMS residual 9.6962524006412786e-11
+Jacobi converged after 332 iterations
+Time step 711 time 0.71100000 Jacobi iterations 332 RMS residual 9.6956653084141478e-11
+Jacobi converged after 332 iterations
+Time step 712 time 0.71200000 Jacobi iterations 332 RMS residual 9.6956647402439941e-11
+Jacobi converged after 332 iterations
+Time step 713 time 0.71300000 Jacobi iterations 332 RMS residual 9.6954141075854056e-11
+Jacobi converged after 332 iterations
+Time step 714 time 0.71400000 Jacobi iterations 332 RMS residual 9.6951291657881674e-11
+Jacobi converged after 332 iterations
+Time step 715 time 0.71500000 Jacobi iterations 332 RMS residual 9.6950645249978197e-11
+Jacobi converged after 332 iterations
+Time step 716 time 0.71600000 Jacobi iterations 332 RMS residual 9.6946922001606390e-11
+Jacobi converged after 332 iterations
+Time step 717 time 0.71700000 Jacobi iterations 332 RMS residual 9.6945039408470844e-11
+Jacobi converged after 332 iterations
+Time step 718 time 0.71800000 Jacobi iterations 332 RMS residual 9.6941840949607330e-11
+Jacobi converged after 332 iterations
+Time step 719 time 0.71900000 Jacobi iterations 332 RMS residual 9.6942394102089302e-11
+Jacobi converged after 332 iterations
+Time step 720 time 0.72000000 Jacobi iterations 332 RMS residual 9.6940181557238528e-11
+Jacobi converged after 332 iterations
+Time step 721 time 0.72100000 Jacobi iterations 332 RMS residual 9.6939007354577140e-11
+Jacobi converged after 332 iterations
+Time step 722 time 0.72200000 Jacobi iterations 332 RMS residual 9.6940594734240535e-11
+Jacobi converged after 332 iterations
+Time step 723 time 0.72300000 Jacobi iterations 332 RMS residual 9.6938111262877784e-11
+Jacobi converged after 332 iterations
+Time step 724 time 0.72400000 Jacobi iterations 332 RMS residual 9.6936667863186581e-11
+Jacobi converged after 332 iterations
+Time step 725 time 0.72500000 Jacobi iterations 332 RMS residual 9.6934458756347647e-11
+Jacobi converged after 332 iterations
+Time step 726 time 0.72600000 Jacobi iterations 332 RMS residual 9.6938472189137704e-11
+Jacobi converged after 332 iterations
+Time step 727 time 0.72700000 Jacobi iterations 332 RMS residual 9.6934599697317128e-11
+Jacobi converged after 332 iterations
+Time step 728 time 0.72800000 Jacobi iterations 332 RMS residual 9.6928719597234948e-11
+Jacobi converged after 332 iterations
+Time step 729 time 0.72900000 Jacobi iterations 332 RMS residual 9.6931438238302887e-11
+Jacobi converged after 332 iterations
+Time step 730 time 0.73000000 Jacobi iterations 332 RMS residual 9.6931129448254868e-11
+Jacobi converged after 332 iterations
+Time step 731 time 0.73100000 Jacobi iterations 332 RMS residual 9.6924027841661473e-11
+Jacobi converged after 332 iterations
+Time step 732 time 0.73200000 Jacobi iterations 332 RMS residual 9.6919645941371315e-11
+Jacobi converged after 332 iterations
+Time step 733 time 0.73300000 Jacobi iterations 332 RMS residual 9.6917384621435347e-11
+Jacobi converged after 332 iterations
+Time step 734 time 0.73400000 Jacobi iterations 332 RMS residual 9.6918209773406913e-11
+Jacobi converged after 332 iterations
+Time step 735 time 0.73500000 Jacobi iterations 332 RMS residual 9.6912762839230498e-11
+Jacobi converged after 332 iterations
+Time step 736 time 0.73600000 Jacobi iterations 332 RMS residual 9.6911626791781909e-11
+Jacobi converged after 332 iterations
+Time step 737 time 0.73700000 Jacobi iterations 332 RMS residual 9.6908686278088023e-11
+Jacobi converged after 332 iterations
+Time step 738 time 0.73800000 Jacobi iterations 332 RMS residual 9.6904215539831671e-11
+Jacobi converged after 332 iterations
+Time step 739 time 0.73900000 Jacobi iterations 332 RMS residual 9.6901636744493826e-11
+Jacobi converged after 332 iterations
+Time step 740 time 0.74000000 Jacobi iterations 332 RMS residual 9.6901207222597174e-11
+Jacobi converged after 332 iterations
+Time step 741 time 0.74100000 Jacobi iterations 332 RMS residual 9.6901629942915019e-11
+Jacobi converged after 332 iterations
+Time step 742 time 0.74200000 Jacobi iterations 332 RMS residual 9.6896326119149482e-11
+Jacobi converged after 332 iterations
+Time step 743 time 0.74300000 Jacobi iterations 332 RMS residual 9.6894113135666219e-11
+Jacobi converged after 332 iterations
+Time step 744 time 0.74400000 Jacobi iterations 332 RMS residual 9.6888462644332278e-11
+Jacobi converged after 332 iterations
+Time step 745 time 0.74500000 Jacobi iterations 332 RMS residual 9.6882216681364974e-11
+Jacobi converged after 332 iterations
+Time step 746 time 0.74600000 Jacobi iterations 332 RMS residual 9.6880390789253307e-11
+Jacobi converged after 332 iterations
+Time step 747 time 0.74700000 Jacobi iterations 332 RMS residual 9.6874621826975507e-11
+Jacobi converged after 332 iterations
+Time step 748 time 0.74800000 Jacobi iterations 332 RMS residual 9.6870681116859627e-11
+Jacobi converged after 332 iterations
+Time step 749 time 0.74900000 Jacobi iterations 332 RMS residual 9.6872900801007007e-11
+Jacobi converged after 332 iterations
+Time step 750 time 0.75000000 Jacobi iterations 332 RMS residual 9.6878320298085228e-11
+Jacobi converged after 332 iterations
+Time step 751 time 0.75100000 Jacobi iterations 332 RMS residual 9.6875958687626169e-11
+Jacobi converged after 332 iterations
+Time step 752 time 0.75200000 Jacobi iterations 332 RMS residual 9.6874211031562141e-11
+Jacobi converged after 332 iterations
+Time step 753 time 0.75300000 Jacobi iterations 332 RMS residual 9.6866146081594784e-11
+Jacobi converged after 332 iterations
+Time step 754 time 0.75400000 Jacobi iterations 332 RMS residual 9.6860894275777985e-11
+Jacobi converged after 332 iterations
+Time step 755 time 0.75500000 Jacobi iterations 332 RMS residual 9.6858078879214478e-11
+Jacobi converged after 332 iterations
+Time step 756 time 0.75600000 Jacobi iterations 332 RMS residual 9.6857297672651551e-11
+Jacobi converged after 332 iterations
+Time step 757 time 0.75700000 Jacobi iterations 332 RMS residual 9.6854291573379185e-11
+Jacobi converged after 332 iterations
+Time step 758 time 0.75800000 Jacobi iterations 332 RMS residual 9.6851329987390380e-11
+Jacobi converged after 332 iterations
+Time step 759 time 0.75900000 Jacobi iterations 332 RMS residual 9.6847530231493709e-11
+Jacobi converged after 332 iterations
+Time step 760 time 0.76000000 Jacobi iterations 332 RMS residual 9.6845531083272136e-11
+Jacobi converged after 332 iterations
+Time step 761 time 0.76100000 Jacobi iterations 332 RMS residual 9.6841601659378907e-11
+Jacobi converged after 332 iterations
+Time step 762 time 0.76200000 Jacobi iterations 332 RMS residual 9.6834891586896745e-11
+Jacobi converged after 332 iterations
+Time step 763 time 0.76300000 Jacobi iterations 332 RMS residual 9.6830245051656559e-11
+Jacobi converged after 332 iterations
+Time step 764 time 0.76400000 Jacobi iterations 332 RMS residual 9.6825623602550285e-11
+Jacobi converged after 332 iterations
+Time step 765 time 0.76500000 Jacobi iterations 332 RMS residual 9.6825075527684540e-11
+Jacobi converged after 332 iterations
+Time step 766 time 0.76600000 Jacobi iterations 332 RMS residual 9.6826388088644654e-11
+Jacobi converged after 332 iterations
+Time step 767 time 0.76700000 Jacobi iterations 332 RMS residual 9.6821237576983879e-11
+Jacobi converged after 332 iterations
+Time step 768 time 0.76800000 Jacobi iterations 332 RMS residual 9.6819569010119493e-11
+Jacobi converged after 332 iterations
+Time step 769 time 0.76900000 Jacobi iterations 332 RMS residual 9.6817928736953316e-11
+Jacobi converged after 332 iterations
+Time step 770 time 0.77000000 Jacobi iterations 332 RMS residual 9.6816100907887894e-11
+Jacobi converged after 332 iterations
+Time step 771 time 0.77100000 Jacobi iterations 332 RMS residual 9.6809701704967341e-11
+Jacobi converged after 332 iterations
+Time step 772 time 0.77200000 Jacobi iterations 332 RMS residual 9.6803308673210119e-11
+Jacobi converged after 332 iterations
+Time step 773 time 0.77300000 Jacobi iterations 332 RMS residual 9.6802547683811906e-11
+Jacobi converged after 332 iterations
+Time step 774 time 0.77400000 Jacobi iterations 332 RMS residual 9.6799824543514757e-11
+Jacobi converged after 332 iterations
+Time step 775 time 0.77500000 Jacobi iterations 332 RMS residual 9.6794559935702028e-11
+Jacobi converged after 332 iterations
+Time step 776 time 0.77600000 Jacobi iterations 332 RMS residual 9.6786224733972816e-11
+Jacobi converged after 332 iterations
+Time step 777 time 0.77700000 Jacobi iterations 332 RMS residual 9.6785837052436986e-11
+Jacobi converged after 332 iterations
+Time step 778 time 0.77800000 Jacobi iterations 332 RMS residual 9.6787170176722062e-11
+Jacobi converged after 332 iterations
+Time step 779 time 0.77900000 Jacobi iterations 332 RMS residual 9.6778365287802728e-11
+Jacobi converged after 332 iterations
+Time step 780 time 0.78000000 Jacobi iterations 332 RMS residual 9.6777444399845161e-11
+Jacobi converged after 332 iterations
+Time step 781 time 0.78100000 Jacobi iterations 332 RMS residual 9.6769988015273436e-11
+Jacobi converged after 332 iterations
+Time step 782 time 0.78200000 Jacobi iterations 332 RMS residual 9.6768920871685039e-11
+Jacobi converged after 332 iterations
+Time step 783 time 0.78300000 Jacobi iterations 332 RMS residual 9.6764406783216617e-11
+Jacobi converged after 332 iterations
+Time step 784 time 0.78400000 Jacobi iterations 332 RMS residual 9.6761582011065330e-11
+Jacobi converged after 332 iterations
+Time step 785 time 0.78500000 Jacobi iterations 332 RMS residual 9.6758661566261074e-11
+Jacobi converged after 332 iterations
+Time step 786 time 0.78600000 Jacobi iterations 332 RMS residual 9.6752949534439421e-11
+Jacobi converged after 332 iterations
+Time step 787 time 0.78700000 Jacobi iterations 332 RMS residual 9.6755956861709602e-11
+Jacobi converged after 332 iterations
+Time step 788 time 0.78800000 Jacobi iterations 332 RMS residual 9.6754227096306499e-11
+Jacobi converged after 332 iterations
+Time step 789 time 0.78900000 Jacobi iterations 332 RMS residual 9.6745999098508822e-11
+Jacobi converged after 332 iterations
+Time step 790 time 0.79000000 Jacobi iterations 332 RMS residual 9.6734387876998900e-11
+Jacobi converged after 332 iterations
+Time step 791 time 0.79100000 Jacobi iterations 332 RMS residual 9.6731477560219151e-11
+Jacobi converged after 332 iterations
+Time step 792 time 0.79200000 Jacobi iterations 332 RMS residual 9.6730099305040723e-11
+Jacobi converged after 332 iterations
+Time step 793 time 0.79300000 Jacobi iterations 332 RMS residual 9.6727457637938255e-11
+Jacobi converged after 332 iterations
+Time step 794 time 0.79400000 Jacobi iterations 332 RMS residual 9.6721561170820842e-11
+Jacobi converged after 332 iterations
+Time step 795 time 0.79500000 Jacobi iterations 332 RMS residual 9.6721953439078157e-11
+Jacobi converged after 332 iterations
+Time step 796 time 0.79600000 Jacobi iterations 332 RMS residual 9.6714658289537754e-11
+Jacobi converged after 332 iterations
+Time step 797 time 0.79700000 Jacobi iterations 332 RMS residual 9.6713876803089051e-11
+Jacobi converged after 332 iterations
+Time step 798 time 0.79800000 Jacobi iterations 332 RMS residual 9.6712593594363145e-11
+Jacobi converged after 332 iterations
+Time step 799 time 0.79900000 Jacobi iterations 332 RMS residual 9.6721593894581149e-11
+Jacobi converged after 332 iterations
+Time step 800 time 0.80000000 Jacobi iterations 332 RMS residual 9.6721173515870661e-11
+Jacobi converged after 332 iterations
+Time step 801 time 0.80100000 Jacobi iterations 332 RMS residual 9.6716667371562718e-11
+Jacobi converged after 332 iterations
+Time step 802 time 0.80200000 Jacobi iterations 332 RMS residual 9.6713524334281948e-11
+Jacobi converged after 332 iterations
+Time step 803 time 0.80300000 Jacobi iterations 332 RMS residual 9.6712971196835379e-11
+Jacobi converged after 332 iterations
+Time step 804 time 0.80400000 Jacobi iterations 332 RMS residual 9.6706928555317305e-11
+Jacobi converged after 332 iterations
+Time step 805 time 0.80500000 Jacobi iterations 332 RMS residual 9.6703486337495256e-11
+Jacobi converged after 332 iterations
+Time step 806 time 0.80600000 Jacobi iterations 332 RMS residual 9.6697283650967207e-11
+Jacobi converged after 332 iterations
+Time step 807 time 0.80700000 Jacobi iterations 332 RMS residual 9.6693927656976856e-11
+Jacobi converged after 332 iterations
+Time step 808 time 0.80800000 Jacobi iterations 332 RMS residual 9.6687591903473177e-11
+Jacobi converged after 332 iterations
+Time step 809 time 0.80900000 Jacobi iterations 332 RMS residual 9.6683804565746969e-11
+Jacobi converged after 332 iterations
+Time step 810 time 0.81000000 Jacobi iterations 332 RMS residual 9.6672882952045462e-11
+Jacobi converged after 332 iterations
+Time step 811 time 0.81100000 Jacobi iterations 332 RMS residual 9.6668292018086469e-11
+Jacobi converged after 332 iterations
+Time step 812 time 0.81200000 Jacobi iterations 332 RMS residual 9.6666578839848718e-11
+Jacobi converged after 332 iterations
+Time step 813 time 0.81300000 Jacobi iterations 332 RMS residual 9.6663990920918563e-11
+Jacobi converged after 332 iterations
+Time step 814 time 0.81400000 Jacobi iterations 332 RMS residual 9.6654975287158237e-11
+Jacobi converged after 332 iterations
+Time step 815 time 0.81500000 Jacobi iterations 332 RMS residual 9.6650675764964719e-11
+Jacobi converged after 332 iterations
+Time step 816 time 0.81600000 Jacobi iterations 332 RMS residual 9.6644825405024685e-11
+Jacobi converged after 332 iterations
+Time step 817 time 0.81700000 Jacobi iterations 332 RMS residual 9.6642102067297541e-11
+Jacobi converged after 332 iterations
+Time step 818 time 0.81800000 Jacobi iterations 332 RMS residual 9.6638932348445884e-11
+Jacobi converged after 332 iterations
+Time step 819 time 0.81900000 Jacobi iterations 332 RMS residual 9.6635198032529920e-11
+Jacobi converged after 332 iterations
+Time step 820 time 0.82000000 Jacobi iterations 332 RMS residual 9.6629487549847492e-11
+Jacobi converged after 332 iterations
+Time step 821 time 0.82100000 Jacobi iterations 332 RMS residual 9.6624645391441664e-11
+Jacobi converged after 332 iterations
+Time step 822 time 0.82200000 Jacobi iterations 332 RMS residual 9.6626240526075426e-11
+Jacobi converged after 332 iterations
+Time step 823 time 0.82300000 Jacobi iterations 332 RMS residual 9.6619765365174286e-11
+Jacobi converged after 332 iterations
+Time step 824 time 0.82400000 Jacobi iterations 332 RMS residual 9.6615353080122948e-11
+Jacobi converged after 332 iterations
+Time step 825 time 0.82500000 Jacobi iterations 332 RMS residual 9.6614854388526876e-11
+Jacobi converged after 332 iterations
+Time step 826 time 0.82600000 Jacobi iterations 332 RMS residual 9.6607752651384154e-11
+Jacobi converged after 332 iterations
+Time step 827 time 0.82700000 Jacobi iterations 332 RMS residual 9.6606344998776541e-11
+Jacobi converged after 332 iterations
+Time step 828 time 0.82800000 Jacobi iterations 332 RMS residual 9.6604651581730648e-11
+Jacobi converged after 332 iterations
+Time step 829 time 0.82900000 Jacobi iterations 332 RMS residual 9.6600839099704016e-11
+Jacobi converged after 332 iterations
+Time step 830 time 0.83000000 Jacobi iterations 332 RMS residual 9.6598131607019780e-11
+Jacobi converged after 332 iterations
+Time step 831 time 0.83100000 Jacobi iterations 332 RMS residual 9.6594664629752495e-11
+Jacobi converged after 332 iterations
+Time step 832 time 0.83200000 Jacobi iterations 332 RMS residual 9.6593267587995811e-11
+Jacobi converged after 332 iterations
+Time step 833 time 0.83300000 Jacobi iterations 332 RMS residual 9.6591920888281067e-11
+Jacobi converged after 332 iterations
+Time step 834 time 0.83400000 Jacobi iterations 332 RMS residual 9.6587807282003106e-11
+Jacobi converged after 332 iterations
+Time step 835 time 0.83500000 Jacobi iterations 332 RMS residual 9.6581803137151565e-11
+Jacobi converged after 332 iterations
+Time step 836 time 0.83600000 Jacobi iterations 332 RMS residual 9.6581877764281368e-11
+Jacobi converged after 332 iterations
+Time step 837 time 0.83700000 Jacobi iterations 332 RMS residual 9.6580694645375081e-11
+Jacobi converged after 332 iterations
+Time step 838 time 0.83800000 Jacobi iterations 332 RMS residual 9.6579872927235431e-11
+Jacobi converged after 332 iterations
+Time step 839 time 0.83900000 Jacobi iterations 332 RMS residual 9.6580013793017309e-11
+Jacobi converged after 332 iterations
+Time step 840 time 0.84000000 Jacobi iterations 332 RMS residual 9.6577240270093780e-11
+Jacobi converged after 332 iterations
+Time step 841 time 0.84100000 Jacobi iterations 332 RMS residual 9.6571816697352635e-11
+Jacobi converged after 332 iterations
+Time step 842 time 0.84200000 Jacobi iterations 332 RMS residual 9.6569405416517319e-11
+Jacobi converged after 332 iterations
+Time step 843 time 0.84300000 Jacobi iterations 332 RMS residual 9.6567480051330384e-11
+Jacobi converged after 332 iterations
+Time step 844 time 0.84400000 Jacobi iterations 332 RMS residual 9.6566302989204143e-11
+Jacobi converged after 332 iterations
+Time step 845 time 0.84500000 Jacobi iterations 332 RMS residual 9.6567732004253342e-11
+Jacobi converged after 332 iterations
+Time step 846 time 0.84600000 Jacobi iterations 332 RMS residual 9.6569331308031492e-11
+Jacobi converged after 332 iterations
+Time step 847 time 0.84700000 Jacobi iterations 332 RMS residual 9.6571262386765189e-11
+Jacobi converged after 332 iterations
+Time step 848 time 0.84800000 Jacobi iterations 332 RMS residual 9.6567031166111626e-11
+Jacobi converged after 332 iterations
+Time step 849 time 0.84900000 Jacobi iterations 332 RMS residual 9.6571492019100664e-11
+Jacobi converged after 332 iterations
+Time step 850 time 0.85000000 Jacobi iterations 332 RMS residual 9.6571665217631136e-11
+Jacobi converged after 332 iterations
+Time step 851 time 0.85100000 Jacobi iterations 332 RMS residual 9.6569410291750613e-11
+Jacobi converged after 332 iterations
+Time step 852 time 0.85200000 Jacobi iterations 332 RMS residual 9.6571575876137304e-11
+Jacobi converged after 332 iterations
+Time step 853 time 0.85300000 Jacobi iterations 332 RMS residual 9.6569720937776666e-11
+Jacobi converged after 332 iterations
+Time step 854 time 0.85400000 Jacobi iterations 332 RMS residual 9.6573459347460159e-11
+Jacobi converged after 332 iterations
+Time step 855 time 0.85500000 Jacobi iterations 332 RMS residual 9.6572580921684239e-11
+Jacobi converged after 332 iterations
+Time step 856 time 0.85600000 Jacobi iterations 332 RMS residual 9.6574136648625282e-11
+Jacobi converged after 332 iterations
+Time step 857 time 0.85700000 Jacobi iterations 332 RMS residual 9.6576963440111852e-11
+Jacobi converged after 332 iterations
+Time step 858 time 0.85800000 Jacobi iterations 332 RMS residual 9.6574395563269161e-11
+Jacobi converged after 332 iterations
+Time step 859 time 0.85900000 Jacobi iterations 332 RMS residual 9.6571047052940243e-11
+Jacobi converged after 332 iterations
+Time step 860 time 0.86000000 Jacobi iterations 332 RMS residual 9.6567161413936111e-11
+Jacobi converged after 332 iterations
+Time step 861 time 0.86100000 Jacobi iterations 332 RMS residual 9.6566720425719323e-11
+Jacobi converged after 332 iterations
+Time step 862 time 0.86200000 Jacobi iterations 332 RMS residual 9.6566996276678842e-11
+Jacobi converged after 332 iterations
+Time step 863 time 0.86300000 Jacobi iterations 332 RMS residual 9.6562269228625391e-11
+Jacobi converged after 332 iterations
+Time step 864 time 0.86400000 Jacobi iterations 332 RMS residual 9.6559077535330229e-11
+Jacobi converged after 332 iterations
+Time step 865 time 0.86500000 Jacobi iterations 332 RMS residual 9.6560435406344191e-11
+Jacobi converged after 332 iterations
+Time step 866 time 0.86600000 Jacobi iterations 332 RMS residual 9.6562540554292158e-11
+Jacobi converged after 332 iterations
+Time step 867 time 0.86700000 Jacobi iterations 332 RMS residual 9.6556255349625777e-11
+Jacobi converged after 332 iterations
+Time step 868 time 0.86800000 Jacobi iterations 332 RMS residual 9.6557413280575127e-11
+Jacobi converged after 332 iterations
+Time step 869 time 0.86900000 Jacobi iterations 332 RMS residual 9.6551729345751080e-11
+Jacobi converged after 332 iterations
+Time step 870 time 0.87000000 Jacobi iterations 332 RMS residual 9.6545898699167488e-11
+Jacobi converged after 332 iterations
+Time step 871 time 0.87100000 Jacobi iterations 332 RMS residual 9.6549240591467864e-11
+Jacobi converged after 332 iterations
+Time step 872 time 0.87200000 Jacobi iterations 332 RMS residual 9.6549138646153853e-11
+Jacobi converged after 332 iterations
+Time step 873 time 0.87300000 Jacobi iterations 332 RMS residual 9.6548184106366706e-11
+Jacobi converged after 332 iterations
+Time step 874 time 0.87400000 Jacobi iterations 332 RMS residual 9.6540329196528484e-11
+Jacobi converged after 332 iterations
+Time step 875 time 0.87500000 Jacobi iterations 332 RMS residual 9.6533678107833493e-11
+Jacobi converged after 332 iterations
+Time step 876 time 0.87600000 Jacobi iterations 332 RMS residual 9.6534616601473245e-11
+Jacobi converged after 332 iterations
+Time step 877 time 0.87700000 Jacobi iterations 332 RMS residual 9.6533376163747820e-11
+Jacobi converged after 332 iterations
+Time step 878 time 0.87800000 Jacobi iterations 332 RMS residual 9.6528685284940145e-11
+Jacobi converged after 332 iterations
+Time step 879 time 0.87900000 Jacobi iterations 332 RMS residual 9.6525928884816752e-11
+Jacobi converged after 332 iterations
+Time step 880 time 0.88000000 Jacobi iterations 332 RMS residual 9.6518169804119014e-11
+Jacobi converged after 332 iterations
+Time step 881 time 0.88100000 Jacobi iterations 332 RMS residual 9.6520333194457132e-11
+Jacobi converged after 332 iterations
+Time step 882 time 0.88200000 Jacobi iterations 332 RMS residual 9.6521710170124839e-11
+Jacobi converged after 332 iterations
+Time step 883 time 0.88300000 Jacobi iterations 332 RMS residual 9.6518368681865963e-11
+Jacobi converged after 332 iterations
+Time step 884 time 0.88400000 Jacobi iterations 332 RMS residual 9.6515013098500322e-11
+Jacobi converged after 332 iterations
+Time step 885 time 0.88500000 Jacobi iterations 332 RMS residual 9.6512625270570385e-11
+Jacobi converged after 332 iterations
+Time step 886 time 0.88600000 Jacobi iterations 332 RMS residual 9.6518501541793828e-11
+Jacobi converged after 332 iterations
+Time step 887 time 0.88700000 Jacobi iterations 332 RMS residual 9.6518792144653165e-11
+Jacobi converged after 332 iterations
+Time step 888 time 0.88800000 Jacobi iterations 332 RMS residual 9.6521632920083779e-11
+Jacobi converged after 332 iterations
+Time step 889 time 0.88900000 Jacobi iterations 332 RMS residual 9.6522521572542736e-11
+Jacobi converged after 332 iterations
+Time step 890 time 0.89000000 Jacobi iterations 332 RMS residual 9.6526146999679319e-11
+Jacobi converged after 332 iterations
+Time step 891 time 0.89100000 Jacobi iterations 332 RMS residual 9.6529076300664124e-11
+Jacobi converged after 332 iterations
+Time step 892 time 0.89200000 Jacobi iterations 332 RMS residual 9.6527556925437184e-11
+Jacobi converged after 332 iterations
+Time step 893 time 0.89300000 Jacobi iterations 332 RMS residual 9.6529663958559326e-11
+Jacobi converged after 332 iterations
+Time step 894 time 0.89400000 Jacobi iterations 332 RMS residual 9.6529452216914476e-11
+Jacobi converged after 332 iterations
+Time step 895 time 0.89500000 Jacobi iterations 332 RMS residual 9.6522534031735168e-11
+Jacobi converged after 332 iterations
+Time step 896 time 0.89600000 Jacobi iterations 332 RMS residual 9.6523609310245801e-11
+Jacobi converged after 332 iterations
+Time step 897 time 0.89700000 Jacobi iterations 332 RMS residual 9.6521339790244462e-11
+Jacobi converged after 332 iterations
+Time step 898 time 0.89800000 Jacobi iterations 332 RMS residual 9.6510545184296095e-11
+Jacobi converged after 332 iterations
+Time step 899 time 0.89900000 Jacobi iterations 332 RMS residual 9.6512271741480627e-11
+Jacobi converged after 332 iterations
+Time step 900 time 0.90000000 Jacobi iterations 332 RMS residual 9.6510839223942088e-11
+Jacobi converged after 332 iterations
+Time step 901 time 0.90100000 Jacobi iterations 332 RMS residual 9.6506838914950894e-11
+Jacobi converged after 332 iterations
+Time step 902 time 0.90200000 Jacobi iterations 332 RMS residual 9.6511133196273725e-11
+Jacobi converged after 332 iterations
+Time step 903 time 0.90300000 Jacobi iterations 332 RMS residual 9.6509545878899447e-11
+Jacobi converged after 332 iterations
+Time step 904 time 0.90400000 Jacobi iterations 332 RMS residual 9.6508662637149323e-11
+Jacobi converged after 332 iterations
+Time step 905 time 0.90500000 Jacobi iterations 332 RMS residual 9.6507666706620455e-11
+Jacobi converged after 332 iterations
+Time step 906 time 0.90600000 Jacobi iterations 332 RMS residual 9.6511166611877764e-11
+Jacobi converged after 332 iterations
+Time step 907 time 0.90700000 Jacobi iterations 332 RMS residual 9.6513101268109462e-11
+Jacobi converged after 332 iterations
+Time step 908 time 0.90800000 Jacobi iterations 332 RMS residual 9.6509834535758323e-11
+Jacobi converged after 332 iterations
+Time step 909 time 0.90900000 Jacobi iterations 332 RMS residual 9.6512074465928692e-11
+Jacobi converged after 332 iterations
+Time step 910 time 0.91000000 Jacobi iterations 332 RMS residual 9.6509741955780945e-11
+Jacobi converged after 332 iterations
+Time step 911 time 0.91100000 Jacobi iterations 332 RMS residual 9.6509731018206805e-11
+Jacobi converged after 332 iterations
+Time step 912 time 0.91200000 Jacobi iterations 332 RMS residual 9.6516234013165746e-11
+Jacobi converged after 332 iterations
+Time step 913 time 0.91300000 Jacobi iterations 332 RMS residual 9.6504850724629395e-11
+Jacobi converged after 332 iterations
+Time step 914 time 0.91400000 Jacobi iterations 332 RMS residual 9.6506623612081581e-11
+Jacobi converged after 332 iterations
+Time step 915 time 0.91500000 Jacobi iterations 332 RMS residual 9.6510005098846953e-11
+Jacobi converged after 332 iterations
+Time step 916 time 0.91600000 Jacobi iterations 332 RMS residual 9.6506776846573640e-11
+Jacobi converged after 332 iterations
+Time step 917 time 0.91700000 Jacobi iterations 332 RMS residual 9.6506069849587407e-11
+Jacobi converged after 332 iterations
+Time step 918 time 0.91800000 Jacobi iterations 332 RMS residual 9.6505166910088123e-11
+Jacobi converged after 332 iterations
+Time step 919 time 0.91900000 Jacobi iterations 332 RMS residual 9.6501781196727645e-11
+Jacobi converged after 332 iterations
+Time step 920 time 0.92000000 Jacobi iterations 332 RMS residual 9.6501250185582146e-11
+Jacobi converged after 332 iterations
+Time step 921 time 0.92100000 Jacobi iterations 332 RMS residual 9.6494982015537452e-11
+Jacobi converged after 332 iterations
+Time step 922 time 0.92200000 Jacobi iterations 332 RMS residual 9.6493858655531923e-11
+Jacobi converged after 332 iterations
+Time step 923 time 0.92300000 Jacobi iterations 332 RMS residual 9.6495810175806875e-11
+Jacobi converged after 332 iterations
+Time step 924 time 0.92400000 Jacobi iterations 332 RMS residual 9.6489458880049815e-11
+Jacobi converged after 332 iterations
+Time step 925 time 0.92500000 Jacobi iterations 332 RMS residual 9.6486916742948951e-11
+Jacobi converged after 332 iterations
+Time step 926 time 0.92600000 Jacobi iterations 332 RMS residual 9.6480234568713624e-11
+Jacobi converged after 332 iterations
+Time step 927 time 0.92700000 Jacobi iterations 332 RMS residual 9.6479917813785091e-11
+Jacobi converged after 332 iterations
+Time step 928 time 0.92800000 Jacobi iterations 332 RMS residual 9.6473135076432779e-11
+Jacobi converged after 332 iterations
+Time step 929 time 0.92900000 Jacobi iterations 332 RMS residual 9.6461149017073247e-11
+Jacobi converged after 332 iterations
+Time step 930 time 0.93000000 Jacobi iterations 332 RMS residual 9.6462019663853792e-11
+Jacobi converged after 332 iterations
+Time step 931 time 0.93100000 Jacobi iterations 332 RMS residual 9.6456799343458873e-11
+Jacobi converged after 332 iterations
+Time step 932 time 0.93200000 Jacobi iterations 332 RMS residual 9.6453674037257509e-11
+Jacobi converged after 332 iterations
+Time step 933 time 0.93300000 Jacobi iterations 332 RMS residual 9.6455200261851006e-11
+Jacobi converged after 332 iterations
+Time step 934 time 0.93400000 Jacobi iterations 332 RMS residual 9.6448757748905791e-11
+Jacobi converged after 332 iterations
+Time step 935 time 0.93500000 Jacobi iterations 332 RMS residual 9.6449760684601058e-11
+Jacobi converged after 332 iterations
+Time step 936 time 0.93600000 Jacobi iterations 332 RMS residual 9.6445327967398968e-11
+Jacobi converged after 332 iterations
+Time step 937 time 0.93700000 Jacobi iterations 332 RMS residual 9.6445117807671538e-11
+Jacobi converged after 332 iterations
+Time step 938 time 0.93800000 Jacobi iterations 332 RMS residual 9.6439735212763882e-11
+Jacobi converged after 332 iterations
+Time step 939 time 0.93900000 Jacobi iterations 332 RMS residual 9.6446429867730764e-11
+Jacobi converged after 332 iterations
+Time step 940 time 0.94000000 Jacobi iterations 332 RMS residual 9.6445695174700096e-11
+Jacobi converged after 332 iterations
+Time step 941 time 0.94100000 Jacobi iterations 332 RMS residual 9.6443795312641797e-11
+Jacobi converged after 332 iterations
+Time step 942 time 0.94200000 Jacobi iterations 332 RMS residual 9.6447188694774102e-11
+Jacobi converged after 332 iterations
+Time step 943 time 0.94300000 Jacobi iterations 332 RMS residual 9.6442953818232648e-11
+Jacobi converged after 332 iterations
+Time step 944 time 0.94400000 Jacobi iterations 332 RMS residual 9.6445936460397633e-11
+Jacobi converged after 332 iterations
+Time step 945 time 0.94500000 Jacobi iterations 332 RMS residual 9.6438145882087234e-11
+Jacobi converged after 332 iterations
+Time step 946 time 0.94600000 Jacobi iterations 332 RMS residual 9.6438650352895878e-11
+Jacobi converged after 332 iterations
+Time step 947 time 0.94700000 Jacobi iterations 332 RMS residual 9.6433567864606316e-11
+Jacobi converged after 332 iterations
+Time step 948 time 0.94800000 Jacobi iterations 332 RMS residual 9.6431482543683159e-11
+Jacobi converged after 332 iterations
+Time step 949 time 0.94900000 Jacobi iterations 332 RMS residual 9.6433542369570067e-11
+Jacobi converged after 332 iterations
+Time step 950 time 0.95000000 Jacobi iterations 332 RMS residual 9.6434046073337762e-11
+Jacobi converged after 332 iterations
+Time step 951 time 0.95100000 Jacobi iterations 332 RMS residual 9.6428934351279852e-11
+Jacobi converged after 332 iterations
+Time step 952 time 0.95200000 Jacobi iterations 332 RMS residual 9.6427634279111316e-11
+Jacobi converged after 332 iterations
+Time step 953 time 0.95300000 Jacobi iterations 332 RMS residual 9.6433165818968126e-11
+Jacobi converged after 332 iterations
+Time step 954 time 0.95400000 Jacobi iterations 332 RMS residual 9.6433248849522500e-11
+Jacobi converged after 332 iterations
+Time step 955 time 0.95500000 Jacobi iterations 332 RMS residual 9.6430843020064738e-11
+Jacobi converged after 332 iterations
+Time step 956 time 0.95600000 Jacobi iterations 332 RMS residual 9.6423337568106800e-11
+Jacobi converged after 332 iterations
+Time step 957 time 0.95700000 Jacobi iterations 332 RMS residual 9.6420845947229003e-11
+Jacobi converged after 332 iterations
+Time step 958 time 0.95800000 Jacobi iterations 332 RMS residual 9.6413611416348143e-11
+Jacobi converged after 332 iterations
+Time step 959 time 0.95900000 Jacobi iterations 332 RMS residual 9.6400883488829579e-11
+Jacobi converged after 332 iterations
+Time step 960 time 0.96000000 Jacobi iterations 332 RMS residual 9.6396863940633283e-11
+Jacobi converged after 332 iterations
+Time step 961 time 0.96100000 Jacobi iterations 332 RMS residual 9.6401942526896739e-11
+Jacobi converged after 332 iterations
+Time step 962 time 0.96200000 Jacobi iterations 332 RMS residual 9.6401768286143033e-11
+Jacobi converged after 332 iterations
+Time step 963 time 0.96300000 Jacobi iterations 332 RMS residual 9.6398105501249488e-11
+Jacobi converged after 332 iterations
+Time step 964 time 0.96400000 Jacobi iterations 332 RMS residual 9.6403260345598651e-11
+Jacobi converged after 332 iterations
+Time step 965 time 0.96500000 Jacobi iterations 332 RMS residual 9.6395372624690187e-11
+Jacobi converged after 332 iterations
+Time step 966 time 0.96600000 Jacobi iterations 332 RMS residual 9.6391196568454229e-11
+Jacobi converged after 332 iterations
+Time step 967 time 0.96700000 Jacobi iterations 332 RMS residual 9.6387108459927840e-11
+Jacobi converged after 332 iterations
+Time step 968 time 0.96800000 Jacobi iterations 332 RMS residual 9.6387170402208221e-11
+Jacobi converged after 332 iterations
+Time step 969 time 0.96900000 Jacobi iterations 332 RMS residual 9.6389937679447627e-11
+Jacobi converged after 332 iterations
+Time step 970 time 0.97000000 Jacobi iterations 332 RMS residual 9.6389987888190393e-11
+Jacobi converged after 332 iterations
+Time step 971 time 0.97100000 Jacobi iterations 332 RMS residual 9.6384309782220729e-11
+Jacobi converged after 332 iterations
+Time step 972 time 0.97200000 Jacobi iterations 332 RMS residual 9.6391026084517722e-11
+Jacobi converged after 332 iterations
+Time step 973 time 0.97300000 Jacobi iterations 332 RMS residual 9.6392638440220882e-11
+Jacobi converged after 332 iterations
+Time step 974 time 0.97400000 Jacobi iterations 332 RMS residual 9.6394716155327960e-11
+Jacobi converged after 332 iterations
+Time step 975 time 0.97500000 Jacobi iterations 332 RMS residual 9.6392362505142407e-11
+Jacobi converged after 332 iterations
+Time step 976 time 0.97600000 Jacobi iterations 332 RMS residual 9.6392833153292248e-11
+Jacobi converged after 332 iterations
+Time step 977 time 0.97700000 Jacobi iterations 332 RMS residual 9.6384600319682934e-11
+Jacobi converged after 332 iterations
+Time step 978 time 0.97800000 Jacobi iterations 332 RMS residual 9.6386844094640141e-11
+Jacobi converged after 332 iterations
+Time step 979 time 0.97900000 Jacobi iterations 332 RMS residual 9.6385992070647948e-11
+Jacobi converged after 332 iterations
+Time step 980 time 0.98000000 Jacobi iterations 332 RMS residual 9.6377881687548201e-11
+Jacobi converged after 332 iterations
+Time step 981 time 0.98100000 Jacobi iterations 332 RMS residual 9.6373587693215373e-11
+Jacobi converged after 332 iterations
+Time step 982 time 0.98200000 Jacobi iterations 332 RMS residual 9.6371869938941514e-11
+Jacobi converged after 332 iterations
+Time step 983 time 0.98300000 Jacobi iterations 332 RMS residual 9.6365788606788275e-11
+Jacobi converged after 332 iterations
+Time step 984 time 0.98400000 Jacobi iterations 332 RMS residual 9.6358469390158650e-11
+Jacobi converged after 332 iterations
+Time step 985 time 0.98500000 Jacobi iterations 332 RMS residual 9.6359524286422054e-11
+Jacobi converged after 332 iterations
+Time step 986 time 0.98600000 Jacobi iterations 332 RMS residual 9.6354959583769710e-11
+Jacobi converged after 332 iterations
+Time step 987 time 0.98700000 Jacobi iterations 332 RMS residual 9.6355430667333416e-11
+Jacobi converged after 332 iterations
+Time step 988 time 0.98800000 Jacobi iterations 332 RMS residual 9.6353788053213638e-11
+Jacobi converged after 332 iterations
+Time step 989 time 0.98900000 Jacobi iterations 332 RMS residual 9.6361379299091493e-11
+Jacobi converged after 332 iterations
+Time step 990 time 0.99000000 Jacobi iterations 332 RMS residual 9.6362032746375743e-11
+Jacobi converged after 332 iterations
+Time step 991 time 0.99100000 Jacobi iterations 332 RMS residual 9.6354640962490441e-11
+Jacobi converged after 332 iterations
+Time step 992 time 0.99200000 Jacobi iterations 332 RMS residual 9.6357968080925607e-11
+Jacobi converged after 332 iterations
+Time step 993 time 0.99300000 Jacobi iterations 332 RMS residual 9.6359740232072276e-11
+Jacobi converged after 332 iterations
+Time step 994 time 0.99400000 Jacobi iterations 332 RMS residual 9.6358071529668130e-11
+Jacobi converged after 332 iterations
+Time step 995 time 0.99500000 Jacobi iterations 332 RMS residual 9.6347905079207308e-11
+Jacobi converged after 332 iterations
+Time step 996 time 0.99600000 Jacobi iterations 332 RMS residual 9.6350709922661513e-11
+Jacobi converged after 332 iterations
+Time step 997 time 0.99700000 Jacobi iterations 332 RMS residual 9.6353309148258708e-11
+Jacobi converged after 332 iterations
+Time step 998 time 0.99800000 Jacobi iterations 332 RMS residual 9.6343103059392138e-11
+Jacobi converged after 332 iterations
+Time step 999 time 0.99900000 Jacobi iterations 332 RMS residual 9.6343121877320100e-11
+Jacobi converged after 332 iterations
+Time step 1000 time 1.00000000 Jacobi iterations 332 RMS residual 9.6341885788244843e-11
+Dataset 'u0_B0' already found in file opensbli_output.h5 ...  overwriting
+Dataset 'u1_B0' already found in file opensbli_output.h5 ...  overwriting
+Dataset 'u_star_B0' already found in file opensbli_output.h5 ...  overwriting
+Dataset 'v_star_B0' already found in file opensbli_output.h5 ...  overwriting
+Dataset 'x0_B0' already found in file opensbli_output.h5 ...  overwriting
+Dataset 'x1_B0' already found in file opensbli_output.h5 ...  overwriting
+Dataset 'v_at_u_B0' already found in file opensbli_output.h5 ...  overwriting
+Dataset 'u_at_v_B0' already found in file opensbli_output.h5 ...  overwriting
+Dataset 'p_old_B0' already found in file opensbli_output.h5 ...  overwriting
+Dataset 'p_new_B0' already found in file opensbli_output.h5 ...  overwriting
+Dataset 'pressure_rhs_B0' already found in file opensbli_output.h5 ...  overwriting
+Dataset 'pressure_residual_B0' already found in file opensbli_output.h5 ...  overwriting
+Dataset 'u_corrected_B0' already found in file opensbli_output.h5 ...  overwriting
+Dataset 'v_corrected_B0' already found in file opensbli_output.h5 ...  overwriting
+dataset 'Delta0block0' already found in file opensbli_output.h5 ... overwriting
+dataset 'Delta1block0' already found in file opensbli_output.h5 ... overwriting
+dataset 'HDF5_timing' already found in file opensbli_output.h5 ... overwriting
+dataset 'block0np0' already found in file opensbli_output.h5 ... overwriting
+dataset 'block0np1' already found in file opensbli_output.h5 ... overwriting
+dataset 'dt' already found in file opensbli_output.h5 ... overwriting
+dataset 'nu' already found in file opensbli_output.h5 ... overwriting
+dataset 'simulation_time' already found in file opensbli_output.h5 ... overwriting
+dataset 'iter' already found in file opensbli_output.h5 ... overwriting

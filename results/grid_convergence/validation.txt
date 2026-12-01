@@ -1,0 +1,16 @@
+
+===== FINAL GRID CONVERGENCE =====
+Velocity
+16 to 32 order: 1.997951697703787
+32 to 64 order: 2.012221490991919
+Mean order: 2.005086594347853
+Pressure
+16 to 32 order: 1.9936981063696293
+32 to 64 order: 2.025884315301917
+Mean order: 2.009791210835773
+Kinetic energy
+16 to 32 order: 1.9980898716502427
+32 to 64 order: 2.01225619934183
+Mean order: 2.0051730354960364
+
+All final convergence plots saved.

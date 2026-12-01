@@ -1,0 +1,13 @@
+
+===== PRESSURE VALIDATION =====
+Grid shape: (32, 32)
+Mean pressure: 8.728202610421029e-17
+Mean RHS: 1.7618285302889447e-19
+L2 pressure error: 0.0016094821700787104
+Relative L2 error: 0.0032189643401574213
+Percentage error: 0.32189643401574214
+Maximum absolute error: 0.0032189643401576706
+RMS Poisson residual: 9.960164470034277e-11
+Maximum Poisson residual: 1.992184195387381e-10
+
+Plot saved: pressure_validation.png

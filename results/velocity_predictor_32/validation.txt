@@ -1,0 +1,12 @@
+
+===== VELOCITY PREDICTOR VALIDATION =====
+Initial u error : 0.0
+Initial v error : 0.0
+v_at_u interpolation error : 2.220446049250313e-16
+u_at_v interpolation error : 2.220446049250313e-16
+u_star maximum error : 1.0842021724855044e-19
+v_star maximum error : 6.938893903907228e-18
+Initial RMS divergence: 1.2615864444514893e-15
+Predicted RMS divergence: 0.000982484011799248
+Predictor validation: PASS
+Plot saved: velocity_predictor_validation.png
